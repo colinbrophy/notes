@@ -18,6 +18,8 @@ If I don’t need to act, I can wait.
 
 Track concrete, verified breakthroughs rather than speculative meta-debates: what has demonstrably changed, not whether AI might replace physicists in five years.
 
+For AI safety, [[Mechanisms before aggregate AI risk|ask which failure mechanism and warning signs are supported]] rather than repeatedly sampling headline probabilities. Credible precursor evidence can justify action before harm occurs.
+
 **Why:** attention is scarce. Important speculation can be revisited when evidence or real-world outcomes arrive; tracking every intermediate argument adds noise and decision fatigue.
 
 **Avoid (default):**

@@ -62,3 +62,5 @@ If any is false: it’s a latency tax to avoid thinking.
 Practical workflow: [[AI coding agent workflow]].
 
 See also: [[Evergreen skills for AI-assisted coding]], [[End-to-end agent workflows]] (delegating execution and review beyond code).
+
+For safety boundaries, see [[Authority in multi-agent systems]] and [[Monitorability needs revalidation]]: peer messages do not expand permission, and detection needs a tested response path.
