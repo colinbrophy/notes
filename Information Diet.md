@@ -29,6 +29,8 @@ Track concrete, verified breakthroughs rather than speculative meta-debates: wha
 
 * long-form, expert analysis, durable sources
 
+Choose material for what it builds, not merely its serious subject matter or format. [[Intellectual entertainment]] can be recreation; count it as learning only when it adds understanding. A clearly expressed [[Worldview exposition|worldview]] may become familiar well before I run out of posts to read.
+
 **Trust model:**
 
 * don’t seek perfect trust

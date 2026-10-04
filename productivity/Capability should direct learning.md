@@ -64,4 +64,4 @@ For a voluntary interest, "Could AI produce a better output?" need not decide wh
 
 Distilled from a [shared chat](https://chatgpt.com/share/6ac2afed-eb44-83eb-bc7e-97ce033c631c). Related: [[Language Learning]], [[Planning without an AI forecast]].
 
-Related: [[Thinking deeply]], [[Meaningless input]], [[Personal Knowledge Management]].
+Related: [[Thinking deeply]], [[Meaningless input]], [[Personal Knowledge Management]], [[Intellectual entertainment]].
