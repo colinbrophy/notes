@@ -15,3 +15,5 @@ The useful questions are:
 - Is there new evidence or a specific defect capable of changing the legal outcome?
 
 This shifts criticism from substituting my own verdict to examining whether the process was capable of producing a just and reliable decision.
+
+Related: [[Grounds of appeal]], [[Fresh evidence and conviction safety]].

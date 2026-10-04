@@ -10,6 +10,14 @@ The distinction is about what the activity builds, not its format. A history boo
 
 I can enjoy commentary as recreation without counting it as study. The mistake is allowing the feeling of intellectual activity to displace work that builds something. Once I know a writer's worldview, repeated applications may offer progressively less new understanding.
 
+## Granularity is not conceptual depth
+
+A subject can offer endless factual distinctions and careful qualifications without each further question revealing a new principle. Following an evidential dispute through another hundred paragraphs may improve my understanding of that case while adding little conceptual machinery I can use elsewhere.
+
+Detail matters when it changes the conclusion or serves a chosen task. But difficulty, volume and contestability can make an inquiry feel deeper than its marginal learning warrants. Ask what the next layer is likely to change in my understanding, rather than treating the existence of another legitimate question as a reason to pursue it.
+
+This also helps explain why [[An interesting topic can be a costly hobby]]. Distilled from a [later shared chat](https://chatgpt.com/share/6ac2b2cc-c910-83eb-984c-86a59fa90285).
+
 Related: [[Information Diet]], [[Capability should direct learning]], [[Worldview exposition]].
 
 Source: [shared chat](https://chatgpt.com/share/6ac2b08d-eeb0-83ed-bbc2-62f45a6f1e76).
