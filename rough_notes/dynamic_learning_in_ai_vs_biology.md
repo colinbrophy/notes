@@ -59,6 +59,14 @@ None solve the general problem.
 
 ---
 
+## Persistent adaptation is the practical requirement
+
+Distinguish changing model weights from retaining useful lessons through context, retrieval, or external memory. An agent may adapt to a workplace without updating its weights; that does not establish that the adaptation is reliable.
+
+The practical test is whether it retains the right lessons, updates obsolete information, applies exceptions appropriately, and reduces repeated supervision. Count the labour needed to maintain its context and memory. "Can this system adapt cheaply and durably?" is a different question from "Does it perform online weight updates?"
+
+Later qualification from a [shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb). Related: [[Task automation and job replacement]].
+
 ## Open Questions / Uncertainties
 - Can learning be safely separated across timescales in deployed systems?
 - Can we engineer reliable homeostasis and plasticity gating?

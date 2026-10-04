@@ -53,6 +53,14 @@ Use an agent only if all are true:
 
 If any is false: it’s a latency tax to avoid thinking.
 
+## Specificity increases the specification burden
+
+A conventional request lets the model supply familiar defaults. Unusual business rules, state transitions, compatibility constraints, or interaction details leave less room for those defaults: make them explicit through examples, tests, and observable acceptance criteria.
+
+Delegating implementation does not settle what the system should do. Reading less source can be workable when behaviour is well specified and checked; it is not equivalent to understanding less of the intended system. Model-generated tests also need an independent account of the requirements, or they may validate the same mistaken assumption as the code.
+
+Distilled from a [shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb). Related: [[Tacit knowledge]].
+
 ## Parallelism (hiding latency)
 
 - Parallelise **uncertainty** (spikes/competing designs), not shared-state execution.
