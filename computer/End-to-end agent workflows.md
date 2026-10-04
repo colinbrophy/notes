@@ -20,6 +20,20 @@ The same [[AI coding agents|coding-agent]] loop applies beyond code: create → 
 
 Bounded review is not guaranteed convergence. A final unreviewed fix remains unverified, and agent reviewers do not replace your final judgement.
 
+A stronger reviewer does not automatically justify lighter evidence gathering. If it sees only a selected summary, it may never encounter evidence the first pass missed. For research, give the reviewer access to original sources, the search record and unresolved questions, with scope to reopen the investigation.
+
+## Cost per satisfactory result
+
+Judge efficiency by the cost of reaching an acceptable result: model usage, tool calls, retries, waiting, verification and my attention. A cheaper attempt saves little if recovery requires repeated supervision.
+
+Cheap, reliable checks make cheaper attempts more attractive. When errors are hard to detect, weigh their consequences and the cost of review more heavily. Check what the feedback actually covers: passing tests does not establish every requirement, and a plausible synthesis does not establish that the search was complete.
+
+Use a simple default while it meets my needs. Optimise routing when quality, cost, latency or usage limits become a real constraint; manual switching and maintaining a complicated workflow have costs too.
+
+Treat model choice and reasoning effort as settings to compare on representative tasks. Use the same inputs, judge the completed results and keep the lightest setup that meets the quality bar. A universal escalation ladder is less useful than evidence from my workload.
+
+Distilled from a [shared chat](https://chatgpt.com/share/6ac2b31d-4b9c-83eb-acdf-1af5c9e59ad0), with the comparison approach supported by [OpenAI's model-selection guidance](https://developers.openai.com/api/docs/guides/model-selection).
+
 ## Example: BLISS
 
 Claude coordinated music and video generators, built a Windows XP animation renderer, and used chapter-level review/fix passes. The human supplied direction and chose the song. A permission prompt reportedly caused a nine-hour stall; the final polish was not independently reviewed.
