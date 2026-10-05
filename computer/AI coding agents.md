@@ -61,11 +61,29 @@ Delegating implementation does not settle what the system should do. Reading les
 
 Distilled from a [shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb). Related: [[Tacit knowledge]].
 
+## Put human judgement at useful boundaries
+
+For ordinary coding work, my useful loop is:
+
+> choose worthwhile issues and acceptance criteria → autonomous implementation and review → focused PR review/Q&A → autonomous revision and review
+
+Routine checking and repair belong inside autonomous execution, before the PR reaches me. Reading every intermediate AI plan spends attention without necessarily improving the result. Review the diff, behaviour, checks and remaining uncertainties. [[Parallel machines, serial attention|Focus on one stable artifact at a time]].
+
+Move my involvement earlier when the approach itself creates a consequential commitment, such as a migration, security boundary or hard-to-reverse architectural choice.
+
+Under greenfield time pressure, scale review depth to the reach of a mistake. Foundations such as the data model, authentication, deployment, shared abstractions and public contracts deserve deeper scrutiny because later work builds on them. Routine, reversible additions can receive lighter review while still meeting acceptance criteria and checks.
+
 ## Parallelism (hiding latency)
 
 - Parallelise **uncertainty** (spikes/competing designs), not shared-state execution.
-- Cap at **1–2 agent worktrees**.
-- Don’t steer mid-flight; review at the end.
+- Limit active worktrees to what I can review and integrate.
+- Review routine work at completion; surface consequential choices early.
+
+An issue swarm can work through already-filed, independent issues without requiring me to pick the next one serially. I have already selected the work by filing the issues. This buys throughput and convenience; each resulting PR still needs review.
+
+Spare capacity that would otherwise expire can justify bounded attempts, provided the results are worth my review time. Available tokens do not make attention free. Keep changes isolated and prevent overlapping edits.
+
+For the broader decision rule, see [[Subagents need a reason]]. Distilled from a [shared chat](https://chatgpt.com/share/6ac3f243-423c-83ed-9560-82ee93fe2f2e) and its [expanded version](https://chatgpt.com/share/6ac3f9e0-a710-83ed-a020-eba0c0b5dd34).
 
 Practical workflow: [[AI coding agent workflow]].
 

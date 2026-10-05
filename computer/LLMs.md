@@ -78,7 +78,7 @@ Rule-of-thumb cliff:
 
 Codex/Claude-code-style tools can feel better than “raw chat with a local model” mostly because of system design:
 
-- planner/executor separation (think rarely, type fast)
+- planning within execution, with separate stages where a useful artifact makes the handoff worthwhile (see [[Subagents need a reason]])
 - cached decisions/constraints (not replaying long chat history)
 - diffs/patch edits rather than full-file rewrites
 - verification + retries (you see the filtered output)

@@ -20,7 +20,15 @@ The same [[AI coding agents|coding-agent]] loop applies beyond code: create → 
 
 Bounded review is not guaranteed convergence. A final unreviewed fix remains unverified, and agent reviewers do not replace your final judgement.
 
+Set acceptance criteria, review scope and a review budget before the loop. Recheck repairs within that scope; stop when the criteria are met or the budget is exhausted, recording unresolved findings. See [[Subagents need a reason]] for when a separate checking context is useful.
+
 A stronger reviewer does not automatically justify lighter evidence gathering. If it sees only a selected summary, it may never encounter evidence the first pass missed. For research, give the reviewer access to original sources, the search record and unresolved questions, with scope to reopen the investigation.
+
+## Make corrections reusable
+
+When the same failure recurs, examine the original output and corrections. Identify the failure mode and propose the smallest instruction or check that would prevent it. Save an adopted rule where the workflow actually reads it, with an example of the desired behaviour. Verify it on later work; a saved instruction is not evidence that the problem is solved.
+
+Distilled from a [shared chat](https://chatgpt.com/share/6ac3f243-423c-83ed-9560-82ee93fe2f2e).
 
 ## Cost per satisfactory result
 
