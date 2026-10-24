@@ -1,0 +1,68 @@
+# Do At Work
+
+- verdicaltabs
+- claude docus,sildes etc
+- Calud moding/plugs
+    - https://x.com/ClaudeDevs/status/2105721434807083061
+- Plan how to Learn people skills for job
+- Download our app, Colin 📱
+    - https://mail.google.com/mail/#all/19d7256aa708d9c0
+- Remap vim CTL a ex command
+- Extent vim hsotry
+- [ ] https://x.com/ValsAI/status/2112471082397778083
+- [ ] https://www.reddit.com/r/Anthropic/comments/1xas8k5/claude_code_mod_practice_typing_while_claude_works/#lightbox
+- [ ] speedtest tool
+- [ ] set less to pager and setup colours.
+- [ ] Update linked in
+- [ ] Edit rgiestier macros vim
+- [ ] Jev to lower tokens usage mcp
+- [ ] What apps password
+- [ ] Anki nmap
+- [ ] GPT secuitrty settings(personaal)
+- [ ] Your Pension Benefit Statement is in your inbox
+- [ ] https://x.com/code/status/2111208813760319577
+- [ ] auto markdown cleanup
+- [ ] https://github.com/cursor/plugins/tree/main/pstack
+- [ ] Activate your MyMFT account to communicate with your health care team!
+- [ ] Bupa
+    - [ ] Sort out Bupa dentist
+- [ ] REviebnech
+- [ ]  Building secure agents for knowledge work 
+
+    https://www.youtube.com/watch?v=z7cNbsr3b5s
+
+- [ ] Fix the issue triage
+- [ ] https://www.reddit.com/r/ClaudeAI/comments/1vdzdgi/delete_claudemd/
+- [ ] https://www.youtube.com/watch?v=7uumknh43rM
+- [ ] payslips
+- [ ] Your P60 is ready!
+    - https://mail.google.com/mail/#all/19d91c4529e45077
+- [ ] Make sure your contact details are up to date.
+- [ ] Add your beneficiaries 👨‍👩‍👦
+    - [ ] For all pensions
+- [ ] Pension setup
+    - [ ] Download our award-winning app, Colin 📱
+    - [ ] Consider combining pensions.
+    - [ ] Make life easier — bring your pensions together
+    - [ ] Colin, choose or review your beneficiary
+    - [ ] Colin, is your pension on track for the future you want?
+    - [ ] Change of SEI Master Trust administrator – welcome to XPS
+    - [ ] Your pension winter newsletter – review
+    - [ ] Your loved ones matter
+    - [ ] Set up your beneficiaries today 👨‍👩‍👧‍👦
+- [x] Merrge lacoakstatck and dotfiles.
+- [x] Haptic feedback keyboard
+- [x] FW: Your eTickets for Cinderella: A Fairytale
+- [x] ASD-STE100
+- [x] Trace lost pensions.
+- [x] Install Harper at work
+- [x] HMRC app
+- [x] relavitve line nubmers
+- [x] Showmatch vim
+- [x] Vim snippets
+- [x] Wildmenu vim
+- [x] Seee if you cna get vim spellchecker to work in code comments
+- [x] Vim Emacs bindings in insert mode
+- [x] Fix terminal prompt and font and theme
+- [x] network protocols
+- [x] Claim dentist fee

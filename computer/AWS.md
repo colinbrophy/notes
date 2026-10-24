@@ -1,97 +1,110 @@
 # AWS Services — Learning Checklist
 
-Triage for MSP work (law firms + marketing side). Tags:
-- ⭐ **Eager learn** — directly applicable, foundational, or imminent
-- 💤 **Lazy learn** — know it exists, learn on demand
-- ❌ **Don't learn** — irrelevant to current/foreseeable work
+#ai-written
+
+Ranked by usefulness for small-team AWS platform work (multi-account org, ECS apps, Postgres, SSO, Terraform), not by whether we use it today. Eager ≈ Solutions Architect Associate + Security Specialty.
+- ⭐ **Eager learn** — core to the work
+- 💤 **Lazy learn** — learn on demand
+- ❌ **Don't learn** — irrelevant or retired
+- ✅ = used in `platform-automation` — worked example there
 
 ---
 
-## ⭐ Eager Learn — foundational & imminent
+## ⭐ Eager Learn
 
-### Core account & governance (already in flight)
-- [ ] AWS Organizations
-- [ ] IAM
-- [ ] IAM Identity Center
-- [ ] CloudTrail
+### Account & governance
+- [ ] AWS Organizations ✅
+- [ ] IAM ✅
+- [ ] IAM Identity Center ✅
+- [ ] CloudTrail ✅
 - [ ] AWS Config
-- [ ] Control Tower
-- [ ] Service Control Policies *(via Organizations)*
-- [ ] Service Quotas
+- [ ] Control Tower *(standard landing zone; rejected in ADR 0034)*
+- [ ] Service Quotas ✅
 - [ ] Resource Access Manager (RAM)
-- [ ] AWS Artifact *(SOC 2 / ISO reports for client audits)*
+- [ ] AWS Artifact
 
-### Security & compliance (law firm table stakes)
-- [ ] Key Management Service (KMS)
-- [ ] Secrets Manager
+### Security & compliance
+- [ ] Key Management Service (KMS) ✅
+- [ ] Secrets Manager *(vs SSM Parameter Store)*
+- [ ] Amazon Inspector ✅
 - [ ] GuardDuty
 - [ ] Security Hub / Security Hub CSPM
-- [ ] AWS Backup
-- [ ] Certificate Manager (ACM)
+- [ ] Amazon Macie *(PII discovery in S3 — legal docs)*
 - [ ] WAF & Shield
-- [ ] Amazon Inspector
-- [ ] Amazon Macie *(PII discovery in S3 — relevant for legal docs)*
+- [ ] Certificate Manager (ACM) ✅
 
-### Networking foundations
-- [ ] VPC
-- [ ] Route 53
+### Networking
+- [ ] VPC ✅
+- [ ] Elastic Load Balancing (ALB/NLB) ✅
+- [ ] Route 53 ✅
 - [ ] CloudFront
-- [ ] API Gateway
+- [ ] API Gateway ✅
+- [ ] Client VPN / Verified Access *(private-subnet access without a bastion)*
 
 ### Compute & containers
-- [ ] EC2
-- [ ] Lambda
-- [ ] Elastic Container Service (ECS)
-- [ ] Elastic Container Registry (ECR)
-- [ ] EC2 Image Builder *(golden AMIs — fits your Ansible philosophy)*
+- [ ] Elastic Container Service (ECS) / Fargate ✅
+- [ ] Elastic Container Registry (ECR) ✅
+- [ ] Lambda ✅
+- [ ] EC2 ✅
+- [ ] Application Auto Scaling ✅
 
-### Storage
-- [ ] S3
+### Storage & backup
+- [ ] S3 ✅
+- [ ] AWS Backup
 - [ ] EFS
-- [ ] AWS Backup *(also listed under security)*
 
-### Database (law firm workloads)
-- [ ] Aurora and RDS
-- [ ] DynamoDB *(when key-value is the right tool)*
-- [ ] ElastiCache
+### Database
+- [ ] Aurora and RDS ✅
+- [ ] ElastiCache ✅
+- [ ] DynamoDB
+
+### App identity
+- [ ] Cognito ✅
+
+### Integration & events
+- [ ] Amazon EventBridge ✅
+- [ ] Simple Notification Service (SNS) ✅
+- [ ] Simple Queue Service (SQS) ✅
+- [ ] Step Functions
+- [ ] Amazon Simple Email Service (SES) *(transactional email, Cognito past 50/day)*
 
 ### Operations & IaC
-- [ ] CloudFormation *(at least to read — Terraform is your primary)*
-- [ ] CloudWatch
-- [ ] Systems Manager
-- [ ] Resource Groups & Tag Editor
-- [ ] Trusted Advisor
+- [ ] CloudWatch ✅
+- [ ] Systems Manager ✅
+- [ ] Amazon Q Developer in chat applications ✅ *(formerly AWS Chatbot)*
+- [ ] CloudFormation *(at least to read — Terraform is primary)*
 - [ ] AWS Health Dashboard
+- [ ] Trusted Advisor
+- [ ] Resource Groups & Tag Editor
 
 ### Cost & billing
-- [ ] Billing and Cost Management
-- [ ] AWS Marketplace *(procurement awareness)*
+- [ ] Billing and Cost Management ✅
+- [ ] Savings Plans / Reserved Instances
 - [ ] AWS Compute Optimizer
+- [ ] AWS Marketplace
 
-### Marketing-side relevant
-- [ ] Amazon Simple Email Service (SES) *(transactional + marketing email)*
-- [ ] Amazon Pinpoint *(campaign tooling)*
-- [ ] AWS Amplify *(hosting marketing sites / landing pages)*
-- [ ] Amazon EventBridge *(event-driven glue)*
-- [ ] Simple Notification Service (SNS)
-- [ ] Simple Queue Service (SQS)
+### Analytics & AI
+- [ ] Athena *(querying CloudTrail / ALB / flow logs in S3)*
+- [ ] Amazon Bedrock ✅
+- [ ] Amazon Textract ✅ *(legal doc OCR)*
 
 ---
 
-## 💤 Lazy Learn — know what it is, dive in when needed
+## 💤 Lazy Learn
 
 ### Compute & containers
-- [ ] Elastic Beanstalk
+- [ ] Elastic Kubernetes Service (EKS) *(common in client environments)*
 - [ ] Batch
 - [ ] AWS App Runner
-- [ ] Lightsail *(useful to know exists for cheap client side projects)*
-- [ ] Elastic Kubernetes Service (EKS) *(skip unless a client demands k8s)*
+- [ ] Elastic Beanstalk
+- [ ] Lightsail
+- [ ] EC2 Image Builder
 - [ ] AWS Outposts
 - [ ] Serverless Application Repository
 
 ### Storage
-- [ ] FSx
 - [ ] S3 Glacier
+- [ ] FSx
 - [ ] Storage Gateway
 - [ ] AWS Elastic Disaster Recovery
 - [ ] Recycle Bin
@@ -105,116 +118,114 @@ Triage for MSP work (law firms + marketing side). Tags:
 - [ ] Amazon Timestream
 
 ### Migration & transfer
-- [ ] AWS Migration Hub
-- [ ] AWS Application Migration Service
-- [ ] Application Discovery Service
 - [ ] Database Migration Service (DMS)
-- [ ] AWS Transfer Family
 - [ ] DataSync
+- [ ] AWS Transfer Family
+- [ ] AWS Application Migration Service
+- [ ] AWS Migration Hub
+- [ ] Application Discovery Service
 - [ ] AWS Snow Family
 
 ### Networking
+- [ ] Transit Gateway *(once VPCs in several accounts need to talk)*
+- [ ] AWS Network Firewall
 - [ ] Direct Connect
 - [ ] Global Accelerator
 - [ ] AWS Cloud Map
-- [ ] AWS App Mesh
 - [ ] Application Recovery Controller
 
 ### Security & identity
-- [ ] Cognito *(if you build any auth-bearing app)*
-- [ ] Directory Service
-- [ ] AWS Firewall Manager
 - [ ] Detective
-- [ ] CloudHSM
+- [ ] AWS Security Incident Response
+- [ ] AWS Firewall Manager
 - [ ] AWS Audit Manager
 - [ ] Security Lake
+- [ ] Directory Service
 - [ ] AWS Private Certificate Authority
-- [ ] AWS Signer
 - [ ] Amazon Verified Permissions
-- [ ] AWS Security Incident Response
+- [ ] AWS Signer
+- [ ] CloudHSM
 
 ### Management & governance
-- [ ] Service Catalog
-- [ ] AWS Auto Scaling
+- [ ] AWS Resource Explorer
+- [ ] AWS User Notifications
+- [ ] Incident Manager
 - [ ] AWS Well-Architected Tool
 - [ ] AWS Resilience Hub
-- [ ] Launch Wizard
-- [ ] AWS Resource Explorer
+- [ ] Service Catalog
+- [ ] AWS Auto Scaling
 - [ ] AWS License Manager
+- [ ] Launch Wizard
 - [ ] AWS Proton
-- [ ] Incident Manager
-- [ ] AWS User Notifications
-- [ ] Amazon Grafana / Amazon Prometheus *(if you ever standardise observability on AWS rather than self-hosted)*
-- [ ] Amazon Q Developer in chat applications *(formerly AWS Chatbot)*
+- [ ] Amazon Grafana / Amazon Prometheus *(if observability standardises on AWS)*
 
 ### Application integration
-- [ ] Step Functions
-- [ ] Amazon AppFlow
 - [ ] Amazon MQ
+- [ ] Amazon AppFlow
 - [ ] Managed Apache Airflow (MWAA)
 - [ ] AWS B2B Data Interchange
 - [ ] SWF
 
-### Analytics (if marketing pulls you here)
-- [ ] Athena
+### Analytics
 - [ ] AWS Glue
 - [ ] Amazon Data Firehose
 - [ ] Kinesis
-- [ ] QuickSight
 - [ ] Amazon OpenSearch Service
-- [ ] EMR
+- [ ] QuickSight
 - [ ] Amazon Redshift
+- [ ] EMR
 
 ### Developer tools
 - [ ] CloudShell
 - [ ] X-Ray
-- [ ] CodeArtifact
-- [ ] CodeBuild / CodeDeploy / CodePipeline / CodeCommit *(you have Woodpecker; know these for client environments)*
-- [ ] AWS FIS (Fault Injection Simulator)
 - [ ] AWS AppConfig
-- [ ] Cloud9
+- [ ] AWS FIS (Fault Injection Simulator)
+- [ ] CodeArtifact
+- [ ] CodeBuild / CodeDeploy / CodePipeline / CodeCommit *(for client environments)*
 - [ ] Infrastructure Composer
 
-### ML (general awareness only)
-- [ ] Amazon Bedrock *(only ML service worth real attention right now)*
+### ML
 - [ ] Amazon Q Developer
-- [ ] Amazon Textract *(legal doc OCR — could be genuinely useful)*
-- [ ] Amazon Transcribe
-- [ ] Amazon Polly
-- [ ] Amazon Translate
 - [ ] Amazon Comprehend
-- [ ] Amazon SageMaker AI *(awareness)*
+- [ ] Amazon Transcribe
+- [ ] Amazon Translate
+- [ ] Amazon Polly
+- [ ] Amazon SageMaker AI
 
 ### Front-end / mobile
+- [ ] AWS Amplify *(rejected in ADR 0039)*
 - [ ] AWS AppSync
-- [ ] Device Farm
 - [ ] Amazon Location Service
+- [ ] Device Farm
 
-### Business apps
-- [ ] Amazon WorkMail *(awareness only — you're not migrating clients here)*
-- [ ] Amazon WorkDocs
-- [ ] AWS End User Messaging
-- [ ] AWS AppFabric
-- [ ] Amazon Connect Customer *(if a client ever wants a call centre)*
-- [ ] Amazon Connect Health
-- [ ] Amazon Connect Decisions
-
-### End user computing
-- [ ] WorkSpaces *(virtual desktops — could come up for a paranoid client)*
+### Business apps & end-user computing
+- [ ] AWS End User Messaging *(SMS/push — Pinpoint's successor)*
+- [ ] WorkSpaces
 - [ ] WorkSpaces Secure Browser
 - [ ] WorkSpaces Thin Client
 - [ ] WorkSpaces Applications
+- [ ] Amazon Connect Customer
+- [ ] Amazon Connect Health
+- [ ] Amazon Connect Decisions
+- [ ] Amazon WorkMail
+- [ ] AWS AppFabric
 
 ### Customer enablement
-- [ ] Support
-- [ ] AWS IQ
+- [ ] Support *(plan tiers gate Trusted Advisor checks)*
 - [ ] AWS re:Post Private
+- [ ] AWS IQ
 
 ---
 
-## ❌ Don't Learn — not relevant
+## ❌ Don't Learn
 
-### Media services *(no AV workloads in scope)*
+### Being retired
+- [ ] ~~Amazon Pinpoint~~ *(end of support Oct 2026 — use End User Messaging / SES)*
+- [ ] ~~AWS App Mesh~~ *(discontinued; ECS Service Connect replaces it)*
+- [ ] ~~Amazon WorkDocs~~
+- [ ] ~~Cloud9~~
+
+### Media services
 - [ ] ~~Kinesis Video Streams~~
 - [ ] ~~MediaConvert~~
 - [ ] ~~MediaLive~~
@@ -227,14 +238,14 @@ Triage for MSP work (law firms + marketing side). Tags:
 - [ ] ~~Amazon Interactive Video Service~~
 - [ ] ~~AWS Deadline Cloud~~
 
-### IoT *(no IoT clients)*
+### IoT
 - [ ] ~~IoT Core~~
 - [ ] ~~IoT Device Defender~~
 - [ ] ~~IoT Device Management~~
 - [ ] ~~IoT Greengrass~~
 - [ ] ~~IoT SiteWise~~
 - [ ] ~~IoT TwinMaker~~
-- [ ] ~~IoT Events~~xxx
+- [ ] ~~IoT Events~~
 - [ ] ~~AWS IoT FleetWise~~
 
 ### Game development
@@ -275,15 +286,15 @@ Triage for MSP work (law firms + marketing side). Tags:
 - [ ] ~~Amazon CodeGuru~~
 - [ ] ~~Amazon DevOps Guru~~
 - [ ] ~~Amazon Q Business~~
-- [ ] ~~Amazon Q~~ *(standalone consumer assistant — you have Claude)*
+- [ ] ~~Amazon Q~~
 - [ ] ~~Amazon Nova Act~~
 - [ ] ~~Amazon Bedrock AgentCore~~
 
 ### Niche analytics
-- [ ] ~~CloudSearch~~ *(superseded by OpenSearch)*
+- [ ] ~~CloudSearch~~
 - [ ] ~~AWS Data Exchange~~
 - [ ] ~~AWS Lake Formation~~
-- [ ] ~~MSK~~ *(unless you go down a Kafka rabbit hole)*
+- [ ] ~~MSK~~
 - [ ] ~~AWS Glue DataBrew~~
 - [ ] ~~Amazon FinSpace~~
 - [ ] ~~Managed Apache Flink~~
@@ -307,16 +318,8 @@ Triage for MSP work (law firms + marketing side). Tags:
 - [ ] ~~Kiro~~
 - [ ] ~~AWS Payment Cryptography~~
 - [ ] ~~AWS Security Agent~~
-- [ ] ~~AWS Billing Conductor~~ *(for AWS resellers, not MSPs)*
+- [ ] ~~AWS Billing Conductor~~
 - [ ] ~~Activate for Startups~~
-- [ ] ~~Managed Services~~ *(AMS — enterprise-scale managed)*
+- [ ] ~~Managed Services~~
 - [ ] ~~AWS Sustainability~~
 - [ ] ~~AWS Partner Central~~
-
----
-
-## Notes
-
-- The "eager" list maps roughly to the AWS Solutions Architect Associate scope plus what you'd need for a security-conscious MSP. If certifications matter to clients, SAA + Security Specialty would cover most of the eager column.
-- Marketing-side picks (SES, Pinpoint, Amplify, EventBridge) assume you'll end up running campaign infra, transactional email, and marketing landing pages. Adjust if the marketing side is purely SaaS-consumer rather than infra-needing.
-- Several "don't learn" items might shift to "lazy learn" if a specific client need surfaces — this is a snapshot, not a permanent verdict.

@@ -503,7 +503,6 @@ Companion note for practical omissions from [[command-triage]]. These are candid
 
 - [ ] `loginctl`: session management
 - [ ] `localectl`: locale settings
-- [ ] `coredumpctl`: manage core dumps
 - [ ] `service`: legacy service wrapper; useful on mixed distros
 - [ ] `systemd-delta`: compare local unit overrides against vendor units
 - [ ] `systemd-analyze`: boot performance analysis

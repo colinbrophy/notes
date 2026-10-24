@@ -32,6 +32,12 @@
   - What to capture: prefer notes that encode your own heuristics/stances and information that is hard to look up again; avoid Wikipedia-style neutral facts that are easy to re-find.
   - Respect intentional edits: if you delete or change something on purpose, don’t “fix” it by reintroducing the old content; ignore unrelated changes unless explicitly asked.
 
+## Google Tasks
+- Use `gtasks-md view` to view Google Tasks in Markdown format.
+- Google Tasks is only for things where something real goes wrong if they are not done. Concrete wording, usefulness, or an admin notification alone does not make something a task.
+- Ideas, optional improvements, experiments, and ongoing routines belong in Obsidian, in notes reachable from `Ideas.md` or an area index.
+- Apply the test from [[TaskSetup]]: “If I never do this, will something real break?” If no, it belongs in Obsidian; if unclear, ask rather than assume a commitment.
+
 ## Testing Guidelines
 - Manual checks only: open the note(s) in Obsidian and confirm headings render, code blocks format, and links/embeds resolve.
 

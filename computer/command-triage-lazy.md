@@ -36,7 +36,7 @@ These tools are outside the current stack or do not justify scheduled study. Use
 ## Terraform / IaC
 - [ ] `infracost` estimates Terraform/OpenTofu cloud costs
 - [ ] `terraform-docs` generates documentation for Terraform modules
-- [ ] `terraform-ls` is the Terraform language server
+- [x] `terraform-ls` is the Terraform language server
 
 ## [[AWS]]
 - [ ] `aws-vault` provides safer AWS credential handling
@@ -46,15 +46,12 @@ These tools are outside the current stack or do not justify scheduled study. Use
 - [ ] `pgcli` is an enhanced PostgreSQL shell with completion and syntax highlighting
 - [ ] `pg_dumpall` dumps all PostgreSQL databases plus global objects like roles
 - [ ] `pg_basebackup` performs physical PostgreSQL and replication base backups
-- [ ] `vacuumdb` runs vacuum/analyze/maintenance without opening `psql`
 - [ ] `reindexdb` rebuilds indexes when debugging corruption or bloat issues
 - [ ] `createuser` creates PostgreSQL roles/users from the CLI
 - [ ] `redis-cli` supports Redis inspection and debugging
 - [ ] `sqlite3` inspects and queries SQLite databases
 
 ## Systemd / logs
-- [ ] `systemctl`: service/unit management (`status`, `list-units`, `cat`, `edit`, `daemon-reload`)
-- [ ] `journalctl`: log viewer (`-u`, `-b`, `-f`)
 - [ ] `oomctl` inspects systemd-oomd state
 - [ ] `rtcwake` suspends/hibernates until a scheduled wake time
 - [x] `timedatectl`: time/timezone/NTP state
@@ -171,7 +168,6 @@ These tools are outside the current stack or do not justify scheduled study. Use
 
 ## File transfer / sync fundamentals
 - [x] `croc` provides simple encrypted file transfer between machines
-- [x] `rsync`: serious file copy/sync
 - [ ] `sshfs` mounts remote directories over SSH
 
 ## User management
@@ -281,14 +277,7 @@ These tools are outside the current stack or do not justify scheduled study. Use
 - [ ] `yq` is the YAML equivalent of `jq`; useful for Ansible debugging
 
 ## Infrastructure debugging
-- [ ] `iostat`: CPU and disk I/O trends (sysstat)
-- [ ] `pidstat`: per-process CPU, memory, and I/O (sysstat)
-- [ ] `lsof`: what has this file/port/socket open
-- [ ] `fuser`: identify processes using a file, socket, or filesystem
-- [ ] `strace`: (via stap/dtrace) — syscall tracing, find why things hang
 - [ ] `ltrace`: trace dynamic library calls, useful beside `strace`
-- [ ] `iotop`: per-process I/O usage
-- [ ] `dmesg`: kernel ring buffer — hardware events, driver issues
 - [ ] `perf`: Linux performance profiling and low-level CPU/system analysis
 
 ## SELinux
@@ -353,9 +342,8 @@ Relevant to your Caddy and internal PKI work.
 - [ ] `npm`: Node package manager
 - [ ] [[Perl]]: regular expressions and older scripting glue
 
-## Build and command monitoring
+## Build automation
 - [ ] `make`: build automation
-- [ ] `watch` repeats a command and displays its changing output
 
 ## Shell language / builtins
 - [ ] `getopts`: parse shell script flags
@@ -384,7 +372,6 @@ Relevant to your Caddy and internal PKI work.
 - [ ] `look`: prefix lookup in sorted word lists/dictionaries; handy, but much lower priority than actual spell checkers
 
 ## Additional file transfer / sync
-- [ ] `rclone`: cloud storage sync (S3, etc.)
 - [ ] `syncthing`: p2p file sync
 
 ## Environment / dotfiles

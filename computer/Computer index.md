@@ -43,6 +43,7 @@ Curated entry point for the `computer/` folder. Start here when you want the mai
 
 ## Systems, storage, and infrastructure
 
+- [[Data management]]
 - [[tty]]
 - [[NixOS]]
 - [[Cloud Storage]]

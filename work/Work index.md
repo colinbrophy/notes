@@ -7,6 +7,7 @@ Entry point for the `work/` folder.
 ## Working notes
 
 - [[TODO]]
+- [[Do At Work]] — work-context ideas and captures
 - [[UseOfLLMsInCoding]]
 
 ## Meetings

@@ -161,3 +161,9 @@ If the system ever feels heavy, moral, or like a measure of worth, the boundary 
 
 If curiosity feels heavy, the container is wrong.
 
+## Open questions
+
+- How to seprarte habits from tasks
+- deep work
+- secudulig in genreal
+

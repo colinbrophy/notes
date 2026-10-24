@@ -92,3 +92,10 @@ Phased strategy:
 ### Ultimate Goal:
 
 > **Unlock native listening → Consume native media massively → Everything else follows**
+
+## Ideas and links
+
+- French numbers
+- Build language tracker
+- Plan to start french speaking
+- https://www.reddit.com/r/languagelearning/s/kQVb5v1QUz

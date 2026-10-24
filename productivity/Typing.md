@@ -6,3 +6,8 @@ Typing speed has diminishing returns for knowledge work once it no longer interr
 - Benefits vary by task; transcription rewards speed, writing and coding do not.
 - Snippets have fixed overhead; small boilerplate is often faster to type.
 - Accuracy and spelling improve flow more than additional speed; see [[Typing error feedback]].
+
+## Ideas
+
+- Regualt typing scedulre.
+    - Plan

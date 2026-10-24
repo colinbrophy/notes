@@ -22,3 +22,9 @@
 
 - Need to be careful, probably worth capturing something in a [[Personal Knowledge Management]] system first before going straight to Anki, as you will end up just reviewing too many cards otherwise.
 ### DON'T FORGET - Memory is a scarce resource
+
+## Maintenance ideas
+
+- Fix anki cards that need fixing (to fx)
+- audit learnt list for acualyly ignored
+- anki terinal

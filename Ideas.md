@@ -1,9 +1,27 @@
 #todo
 
+## Idea notes
+
+- [[personal/Home|Home]]
+- [[personal/Health|Health]]
+- [[personal/Money|Money]]
+- [[personal/Relationships|Relationships]]
+- [[Career development]]
+- [[productivity/Typing|Typing]]
+- [[computer/Anki|Anki]]
+- [[computer/Data management|Data management]]
+- [[productivity/Feed Project|Feed Project]]
+- [[work/Do At Work|Do At Work]]
+- [[personal/letby/Letby ideas|Letby ideas]]
+- [[personal/languages/Language Learning|Language Learning]]
+- [[productivity/TaskSetup|Task system ideas and questions]]
+
+## General ideas
+
 Note also [[Mode ideas]] for the Letby case.
 - auto sync anki
 
-- [polymarket](https://www.theguardian.com/business/2026/apr/11/polymarket-gamblers-betting-iran-war-ukraine-news-truth)
+- [polymarket](https://www.theguardian.com/business/2026/apr/11/polymarket-gamblers-betting-iran-war-ukraine-news-truth) — [[Prediction markets|forecast calibration evidence and limits]]
 - [  ] need to fix amki generation of cards and bad cads
 - sort out phone keyboard 
 - what will be wil be
@@ -42,6 +60,40 @@ Note also [[Mode ideas]] for the Letby case.
 30. Style ideas, work with AI.
 31. Change my brower usgae, less tabs.
 32. Water flosser
+33.  Film - # _You Can See Everything_
 
 RAG for LETBY case with a query engine
 Look at the PDF metadata to see where it came from
+
+## Optional interests
+
+- App time widget
+- Fix reset kobo
+- the Brick (app)
+    - see if it need it or i can tone done use naturally
+    - Previous task due date: 2026-11-01
+- Clean up firefox.
+- Gpt tasks
+- Auto mod for reddit
+- Pokémon cards
+- The gym app
+- Setup AI to fetch staments?
+- openclaw/ or simlar forhabit tracking?
+- Phone theme
+- Polymarket’s Alpha traders
+- https://x.com/thejaan/status/2102807748471865556
+    - scustom ai podcaset
+- Learn how to use phone camera
+- Figure out what music to listen to
+
+## Reading and viewing
+
+- https://x.com/noahlt/status/2108675665373589841
+- https://x.com/ATabarrok/status/2107137534765531523
+- https://x.com/voxdotcom/status/2106338450761015492
+- https://institute.deepmind.com/
+- Declineing feditly is midllei income conutreis
+- https://en.wikipedia.org/wiki/You_Can_See_Everything
+- The Orville
+- https://nautil.us/i-didnt-know-my-mind-was-so-strange-until-i-started-listening-to-it-241144
+- https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1636777/full

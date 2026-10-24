@@ -14,6 +14,8 @@ Curated entry point for the `productivity/` folder.
 
 ## Attention and execution
 
+- [[Ideas]] — entry point for idea notes
+- [[Feed Project]]
 - [[NowFocus]]
 - [[Typing]]
 - [[YouTube]]

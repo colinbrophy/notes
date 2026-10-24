@@ -11,3 +11,11 @@
 Peice of privilege 
 
 Go over the law commission report on criminal appeals.
+
+## Possible topics
+
+- Letby post on staffing
+- Letby post delivery beger
+- norris appeal and letby vague submissions
+- pubpeer gill
+- Write to Owen and MacDonald
