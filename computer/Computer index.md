@@ -56,6 +56,7 @@ Curated entry point for the `computer/` folder. Start here when you want the mai
 
 ## AI and automation
 
+- [[Task automation and job replacement]] — task capability versus complete role coverage
 - [[LLMs]]
 - [[AI coding agents]]
 - [[ChatGPT and Other chatbots]]

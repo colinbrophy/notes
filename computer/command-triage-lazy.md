@@ -48,7 +48,6 @@ These tools are outside the current stack or do not justify scheduled study. Use
 - [ ] `pg_basebackup` performs physical PostgreSQL and replication base backups
 - [ ] `reindexdb` rebuilds indexes when debugging corruption or bloat issues
 - [ ] `createuser` creates PostgreSQL roles/users from the CLI
-- [ ] `redis-cli` supports Redis inspection and debugging
 - [ ] `sqlite3` inspects and queries SQLite databases
 
 ## Systemd / logs
@@ -346,7 +345,7 @@ Relevant to your Caddy and internal PKI work.
 - [ ] `make`: build automation
 
 ## Shell language / builtins
-- [ ] `getopts`: parse shell script flags
+- [x] `getopts`: parse shell script flags
 
 ## Shell / legacy scripting
 - [ ] `expr`: legacy arithmetic/string evaluator you still see in older shell scripts

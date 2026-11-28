@@ -10,6 +10,6 @@ The scale of a possible historical change does not determine its relevance to to
 
 Outside work, [[Capability should direct learning|personally valued capabilities]] and relationships need not depend on outperforming AI. Do not postpone living until the uncertainty is resolved.
 
-Related: [[Evergreen skills for AI-assisted coding]], [[Bounded commitment]].
+Related: [[Evergreen skills for AI-assisted coding]], [[Bounded commitment]], [[Planning under uncertainty]] (estimates, deadlines and delivery trade-offs).
 
 Source: [shared chat](https://chatgpt.com/share/6ac2afed-eb44-83eb-bc7e-97ce033c631c). Forecast dates and financial projections have not been carried over.

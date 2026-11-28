@@ -9,6 +9,14 @@ Money ideas and reference material, not commitments. See [[Ideas]].
 - Your latest statement is ready
     - https://mail.google.com/mail/#all/19d57f5ea3aac2ad
 
+## Concepts
+
+- [[Ownership and residual claims]]
+- [[Financial leverage]]
+- [[Diversification]]
+- [[Economic rents]]
+- [[Opportunity cost]]
+
 ## Optional subscriptions
 
 - FT sbsciption

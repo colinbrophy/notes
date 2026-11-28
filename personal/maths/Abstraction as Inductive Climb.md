@@ -65,6 +65,12 @@ At each layer there "mapping" isn't perfect it's not like an injective function.
 
 ---
 
+## Where the investigation goes next
+
+A concrete problem can motivate an abstraction without deciding where the investigation stops. Counting gives us a reason to work with whole numbers; it doesn’t require us to study how primes are distributed. Pure mathematics pursues questions that arise from the structure itself, even when the original use gives us no reason to ask them. That doesn’t always mean climbing another level of abstraction, and it doesn’t mean choosing questions arbitrarily. See [[Why Arbitrary Formal Systems Are Mostly Uninteresting]].
+
+---
+
 **Philosophical Consequence**:
 
 - You cannot formalise the act of abstraction _as it occurs_, because it involves building the tools that don’t yet exist.

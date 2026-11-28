@@ -2,6 +2,7 @@
 
 ## Idea notes
 
+- [[Concepts index]] — organisations, careers, ownership and decision-making
 - [[personal/Home|Home]]
 - [[personal/Health|Health]]
 - [[personal/Money|Money]]
@@ -19,7 +20,11 @@
 ## General ideas
 
 Note also [[Mode ideas]] for the Letby case.
+
+- Reverse engeer anything (REA)
+- open source android app for example keyboard 
 - auto sync anki
+- https://www.reddit.com/r/ChatGPT/s/XOLiWELZ6W
 
 - [polymarket](https://www.theguardian.com/business/2026/apr/11/polymarket-gamblers-betting-iran-war-ukraine-news-truth) — [[Prediction markets|forecast calibration evidence and limits]]
 - [  ] need to fix amki generation of cards and bad cads
@@ -67,6 +72,8 @@ Look at the PDF metadata to see where it came from
 
 ## Optional interests
 
+- Voice wake-up phone
+- Pay for processional photo
 - App time widget
 - Fix reset kobo
 - the Brick (app)
@@ -88,6 +95,7 @@ Look at the PDF metadata to see where it came from
 
 ## Reading and viewing
 
+- [Instrumental convergence is incoherent](https://www.lesswrong.com/posts/oxZfMvQS9NxcNTozL/instrumental-convergence-is-incoherent)
 - https://x.com/noahlt/status/2108675665373589841
 - https://x.com/ATabarrok/status/2107137534765531523
 - https://x.com/voxdotcom/status/2106338450761015492

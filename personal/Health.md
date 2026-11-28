@@ -2,6 +2,9 @@
 
 Health ideas and routines, not commitments. See [[Ideas]] for other idea notes.
 
+- Activate your MyMFT account to communicate with your health care team!
+    - https://mail.google.com/mail/#all/1a03412a7c77f517
+- Consider buying an air purifier.
 - No social D
     - Only drink alcohol on social occasions.
 - Need to fix health

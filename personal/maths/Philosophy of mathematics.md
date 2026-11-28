@@ -2,6 +2,8 @@
 
 #draft #ai-written
 
+A working definition: mathematics is the systematic study of abstract objects, their properties, and their relationships. This describes what mathematicians study without settling what kind of thing an abstract object is.
+
 My concern is that the precision of mathematics can lend an undeserved sense of precision to questions about its ultimate nature. A checkable proof does not establish that a metaphysical question about mathematical objects is well posed or presently tractable.
 
 Keep three projects distinct: proving results, explaining how people learn and reason mathematically, and investigating mathematical truth or ontology. A cognitive account would not automatically settle ontology. It could nevertheless change which phenomena need explaining and reveal assumptions hidden in the original philosophical question.

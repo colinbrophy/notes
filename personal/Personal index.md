@@ -21,6 +21,7 @@ Entry point for the `personal/` area.
 ## Standalone notes
 
 - [[Capitalism]]
+- [[Economic rents]]
 - [[Emergence]]
 - [[Physics]]
 - [[The Sovereign Individual]]

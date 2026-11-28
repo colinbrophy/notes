@@ -12,6 +12,13 @@ Curated entry point for the `productivity/` folder.
 - [[SubjectLeverage]]
 - [[Zettelkasten]]
 
+## Decisions and learning
+
+- [[Opportunity cost]]
+- [[Small-scale experimentation]]
+- [[Bounded commitment]]
+- [[Survivorship bias]]
+
 ## Attention and execution
 
 - [[Ideas]] — entry point for idea notes

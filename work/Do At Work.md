@@ -1,8 +1,19 @@
 # Do At Work
-
+- [ ] Look into GitHub Actions dependency lockfiles: https://www.reddit.com/r/devops/comments/1xmlv6c/github_actions_now_supports_dependency_lockfiles/
+- [ ] Try any of the pstack skills: https://github.com/cursor/plugins/tree/main/pstack
+- [ ] https://github.com/The-PR-Agent/pr-agent
+- [ ] https://www.youtube.com/watch?v=yrRpnx_iugY
+- [ ] https://github.com/floci-io/floci
+https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+- https://x.com/addyosmani/status/2114604912520921136
 - verdicaltabs
+Hard guardian around clause
 - claude docus,sildes etc
+- look at headphone settigns
+- https://github.com/railwayapp/railpack
+- https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/
 - Calud moding/plugs
+- 
     - https://x.com/ClaudeDevs/status/2105721434807083061
 - Plan how to Learn people skills for job
 - Download our app, Colin 📱
@@ -12,6 +23,7 @@
 - [ ] https://x.com/ValsAI/status/2112471082397778083
 - [ ] https://www.reddit.com/r/Anthropic/comments/1xas8k5/claude_code_mod_practice_typing_while_claude_works/#lightbox
 - [ ] speedtest tool
+- [ ] https://claude.dev/blog/solving-code-review-at-anthropic/#where-this-is-going
 - [ ] set less to pager and setup colours.
 - [ ] Update linked in
 - [ ] Edit rgiestier macros vim

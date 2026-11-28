@@ -18,4 +18,4 @@ Model UX changes fast. The durable wins come from narrowing the interface and ma
 - Agent frameworks unless repeated ROI
 - Delegating invariants (security/concurrency/money) to vibes
 
-Related: [[AI coding agents]], [[AI coding agent workflow]], [[LLMs]], [[Vibe coding]], [[Dijkstra - On the foolishness of natural language programming (EWD 667)]], [[AI chat workflow]].
+Related: [[Career capital]], [[Task automation and job replacement]], [[AI coding agents]], [[AI coding agent workflow]], [[LLMs]], [[Vibe coding]], [[Dijkstra - On the foolishness of natural language programming (EWD 667)]], [[AI chat workflow]].

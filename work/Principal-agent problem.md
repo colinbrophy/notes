@@ -1,0 +1,28 @@
+---
+created: 2026-11-21
+type: concept
+tags:
+  - ai-written
+---
+
+# Principal-agent problem
+
+## Definition
+
+When one person delegates work or decision-making to another, their incentives and information may diverge.
+
+## How it works
+
+The principal cannot perfectly observe the agent’s effort, judgement or constraints. Contracts, monitoring, bonuses and promotion rules attempt to align behaviour, but each can create new distortions. An agent may optimise what is measured rather than what the principal actually values.
+
+## Examples from our discussions
+
+At work, a manager sees deadlines and reports more easily than the quality of a migration. A company may reward visible speed even when a platform engineer is protecting reliability. Similarly, executives and shareholders can have different time horizons.
+
+## Limits and ways to test it
+
+Not every disagreement is an incentive problem. Competence, uncertainty, goodwill and conflicting information can explain behaviour without strategic self-interest. Ask what is observable, what is rewarded and what would count as contrary evidence.
+
+## Related concepts
+
+[[Organisational politics]] · [[Planning under uncertainty]] · [[Economic rents]]

@@ -15,6 +15,12 @@ Capture of a transcript-style snippet about making your work visible by aiming a
 - Build the “value loop”: solve for one → generalize into a reusable system → announce/share so it gets adopted.
 - Notice your “too easy” strengths: problems you’re drawn to, what energizes you, compliments you brush off.
 
+## Distilled concepts
+
+- [[Seeing inefficiencies as opportunities#Career application|Career application of finding valuable problems]] — reusable synthesis; the transcript below remains the source capture.
+- [[Career capital]] — transferable skills and evidence of competence.
+- [[Bargaining power]] — why value created does not automatically become pay received.
+
 ## Cleanup targets
 
 - [[Product-market fit]]

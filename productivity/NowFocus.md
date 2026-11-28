@@ -4,6 +4,7 @@ Treat these as [[Bounded commitment|bounded commitments]], not unlimited duties.
 
 ## Active
 
+- **Career plan** — [[Career development]].
 - **Health** — see [[personal/Health|Health]]. Support both physical and mental health. Restore regular exercise, address the weight gained over the last few months, reduce unnecessary stimulation, and protect unclaimed time for [[The importance of rest|real rest]].
 - **French** — resume [[Language Learning]], with native audio comprehension as the main goal. Use vocabulary study and regular listening to make measurable progress.
 - **Make the new room comfortable** — see [[personal/Home|Home]]. Sort the wires and get a workable chair/desk setup. Budget: three 45-minute sessions. Enough means comfortable and usable, not perfect; stop when that is achieved or the sessions are used, then consciously decide whether more is worthwhile.
@@ -23,7 +24,6 @@ Not active commitments or a queue to work through. No review schedule; return on
 
 - Feed/media experiments — [[productivity/Feed Project|Feed Project]]
 - Data and account hygiene ideas — [[computer/Data management|Data management]]
-- Career ambitions — [[Career development]]
 - Relationship ideas — [[personal/Relationships|Relationships]]
 - Anki improvements — [[computer/Anki|Anki]]
 - Optional work/tooling ideas — [[work/Do At Work|Do At Work]]
