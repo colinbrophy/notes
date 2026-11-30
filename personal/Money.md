@@ -9,6 +9,10 @@ Money ideas and reference material, not commitments. See [[Ideas]].
 - Your latest statement is ready
     - https://mail.google.com/mail/#all/19d57f5ea3aac2ad
 
+## Investment ideas
+
+- Explore buying a house to rely less on stocks. For [[Diversification]], weigh adding property against tying up a large share of my money in one house.
+
 ## Concepts
 
 - [[Ownership and residual claims]]

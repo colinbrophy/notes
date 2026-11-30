@@ -72,6 +72,8 @@ Look at the PDF metadata to see where it came from
 
 ## Optional interests
 
+- Try a VR headset sometime
+- Consider upgrading earphones
 - Voice wake-up phone
 - Pay for processional photo
 - App time widget
