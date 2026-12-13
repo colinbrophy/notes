@@ -25,6 +25,12 @@ A consultancy may recommend the same platform modernisation that staff have been
 
 When a proposal stalls, ask: *What evidence is missing, and who would the person signing off trust to assess it?* An outside review can genuinely test the case, but a large fee and a reputable name don’t make the reviewer independent. See [[Trust and reputation]] and [[Principal-agent problem]].
 
+## Managing up
+
+- [Ask for feedback before the review](https://www.youtube.com/watch?v=bSokTYYPZcE&t=232s). Ask what to change, then make the change visible at the next opportunity. If my manager wants me to speak up more, raise a point at the next team meeting.
+- [Flag bad news while there’s still time to act](https://www.youtube.com/watch?v=bSokTYYPZcE&t=457s). What’s gone wrong? What’s at risk? What options do we have? Which do I recommend, and why?
+- [Find out what my manager is accountable for](https://www.youtube.com/watch?v=bSokTYYPZcE&t=605s). If their manager is asking why delivery is slow, removing a recurring bottleneck may help more than taking on another ticket.
+
 ## Limits and ways to test it
 
 Do not treat every action as calculated politics. Mistakes, habits and genuine disagreement remain common. Test the framework against cases where cooperation happens without obvious self-interest. See [[Cynicism]] for the stance of general trust with evidence-based scepticism.

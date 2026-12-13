@@ -37,6 +37,7 @@ Platform roles at quant firms still fit the second path above. See [[Routes into
 ## Concept and reference notes
 
 - [[Career capital]] — transferable skills, experience and credibility
+- [[Organisational politics#Managing up|Managing up]] — act on feedback, flag risks early and understand my manager’s priorities.
 - [[Job-market price discovery]] — test market value through interviews and offers
 - [[Bargaining power]] — credible alternatives and value captured
 - [[Pay case 2026]] — dated salary research and negotiation context
