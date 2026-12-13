@@ -2,6 +2,7 @@
 
 Ideas and possibilities, not commitments. See [[Ideas]].
 
+- Consider using a passkey for WhatsApp chat backups.
 - Full disk image
 - Go through accounts delete and/or download data
 - Plan for chat leak
@@ -23,6 +24,8 @@ Ideas and possibilities, not commitments. See [[Ideas]].
     - https://mail.google.com/mail/#all/19d35a31ed9d2670
 
 ## Account hygiene
+
+- Before closing an old financial account, check for assets (including in linked accounts) and save transaction history, statements and tax documents. A UK GDPR subject access request can be made in plain language; ask for secure electronic ID verification if needed. Request any deletion after saving the records. See [[Waters ESPP]].
 
 - You shared some Google Account data with Pokémon GO
     - delete

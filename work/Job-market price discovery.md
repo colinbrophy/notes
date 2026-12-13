@@ -13,6 +13,10 @@ Interviewing and receiving offers reveals more about the market price of your la
 
 ## How it works
 
+**Information asymmetry:** employers can’t fully observe what I can do, and I can’t fully observe what they’ll pay or what the job will be like. Interviews and offers reveal some of that information.
+
+**Job search theory:** more searching costs time and effort; weigh that against the chance of finding a materially better match.
+
 Labour markets are heterogeneous and imperfectly transparent. Pay depends on employer budget, location, skill match, timing and bargaining. External offers provide evidence about what a particular employer will actually pay, though an isolated offer is a noisy signal.
 
 ## Separate pay, job difficulty, and hiring difficulty

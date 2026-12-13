@@ -29,7 +29,7 @@
     - [ ] https://sakellar.wordpress.com
     - [ ] /www.campbellramble.ai
     - [ ] https://www.youtube.com/@WelchLabs
-    - [ ] https://x.com/MTSlive
+    - [ ] https://x.com/MTSlive — [[News#MTS: news that updates something|MTS: pick useful interviews rather than tracking the live feed]]
     - [ ] https://scottaaronson.blog/
     - [ ] https://www.youtube.com/@CalNewportMedia/
     - [ ] https://xenaproject.wordpress.com/2026/10/01/to-grieve-or-not-to-grieve/

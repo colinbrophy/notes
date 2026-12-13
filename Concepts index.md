@@ -20,6 +20,10 @@ Concept notes from the revised November 2026 conversation notes, integrated with
 - [[Economic rents]]
 - [[Tournament theory]]
 
+## Political institutions
+
+- [[Senate margins and durable power]] — when a few extra votes change who can block a decision, and what outlasts a majority
+
 ## Management and work
 
 - [[Planning under uncertainty]]
@@ -45,6 +49,7 @@ Concept notes from the revised November 2026 conversation notes, integrated with
 ## Learning from success
 
 - [[Survivorship bias]]
+- [[Originality and hindsight|Hirst’s talent for making people react]] — spotting what would get a reaction and bringing it to an audience
 
 ## Learning by doing
 

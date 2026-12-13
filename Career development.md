@@ -12,6 +12,12 @@ Three possible next moves, not a sequence:
 
 **Next experiment:** Find a few real roles or contracts for each route. Compare what I’d do day to day, what they pay, and what evidence I already have that I could get them.
 
+## What would make staying at TGG worthwhile?
+
+Once the new hire is up to speed, see whether handing over routine env-var changes and deployments actually frees time to build EKS, make architecture decisions and coach someone. That would build [[Career capital]]; swapping ticket work for ticket supervision would add less.
+
+Freedom over how to build isn't control over priorities, time or budget. Judge what I can actually do with that freedom, not just what I nominally own.
+
 ## Longer-term aspiration: quant
 
 A move into quant development, trading, or research is a longer-term aspiration. The entry barriers are high, especially for trading and research, but I don’t need to be sure I’ll get in to give it a fair shot. Apply selectively now rather than ruling myself out in advance.

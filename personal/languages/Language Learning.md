@@ -95,6 +95,7 @@ Phased strategy:
 
 ## Ideas and links
 
+- [[When to stop language study]] — use a quality check for demanding study rather than a daily ceiling.
 - French numbers
 - Build language tracker
 - Plan to start french speaking

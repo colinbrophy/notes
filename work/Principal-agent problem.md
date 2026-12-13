@@ -9,7 +9,7 @@ tags:
 
 ## Definition
 
-When one person delegates work or decision-making to another, their incentives and information may diverge.
+**Principal–agent theory** examines what happens when one person delegates work or decision-making to another and their incentives or information diverge.
 
 ## How it works
 

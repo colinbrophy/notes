@@ -36,7 +36,7 @@ Hard guardian around clause
 - [ ] auto markdown cleanup
 - [ ] https://github.com/cursor/plugins/tree/main/pstack
 - [ ] Activate your MyMFT account to communicate with your health care team!
-- [ ] Bupa
+- [ ] Look into Bupa
     - [ ] Sort out Bupa dentist
 - [ ] REviebnech
 - [ ]  Building secure agents for knowledge work 

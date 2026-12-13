@@ -10,6 +10,7 @@ Index of all files in this folder for quick access.
 - [[Baby C supplmentary stuff]]
 - [[Baby C Supplrementary stuff]]
 - [[Child A locations]]
+- [[Confession rates and nurse convictions]]
 - [[July 3 2023]]
 - [[Stats and letby]]
 - [[Transcripts of Lucy Letby’s Cross-exam - Part 1, Handover Sheets]]
