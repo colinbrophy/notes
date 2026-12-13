@@ -1,34 +1,35 @@
 # Health
 
-Health ideas and routines, not commitments. See [[Ideas]] for other idea notes.
+See [[NowFocus]] for current priorities. The ideas below are options, not a checklist.
 
-- Activate your MyMFT account to communicate with your health care team!
-    - https://mail.google.com/mail/#all/1a03412a7c77f517
-- Consider buying an air purifier.
-- Consider a water flosser.
-- Find a book to wind down with.
-- No social D
-    - Only drink alcohol on social occasions.
-- Need to fix health
-- Stop doing things in bed
-- Coffee situation and caffeine
-- Vitamin d test
-- Suppliemnts sort out
-- cycle to work
-- food situition
-- Regular weight
-    - Done when you have done it for 2 months
-    - Previous task due date: 2026-10-23
-    - [x] 👋🏻 Meet the better app, RENPHO Health
-        - https://mail.google.com/mail/#all/19fdb74bbd5c0a25
-- Gym going
-- Aco tracking
-- Start using spot cream
-    - Done when you have used it for 2 months
-    - Bacne
-        - When used cream for 2 months se reasults.
+## Physical fitness
 
-## Digital habits
+I want to get back to regular exercise. The gym and cycling to work are two options. See also [[Posture]].
 
-- Try a screen time widget.
+## Weight and nutrition
+
+I want to address the weight I’ve gained over the last few months. I paused regular weighing because of the stress after the room move.
+
+- Drinking rule: only drink alcohol on social occasions. Tracking how much I drink is a separate option.
+- Open questions: what, if anything, do I want to change about my eating habits, caffeine intake or supplements?
+
+## Sleep and recovery
+
+- Keep other activities out of bed. See [[Sleep]].
+- Try reading a book to wind down.
+
+## Mental health and stimulation
+
+Reduce unnecessary stimulation and leave time for [[The importance of rest|real rest]].
+
+- Would a screen time widget help me notice how much I use my phone?
 - Can I cut down on phone use without Brick, or would it help?
+- Ideas for changing what I read and watch: [[Feed Project]].
+
+## Preventative health
+
+- Blood pressure: the outstanding task is in Google Tasks.
+- Back acne: I’ve just restarted the cream. The original idea was to assess the results after two months of use.
+- Options to consider: a vitamin D test, a water flosser for dental care and an air purifier.
+
+#ai-written
