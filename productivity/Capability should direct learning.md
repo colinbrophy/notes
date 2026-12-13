@@ -14,6 +14,14 @@ Repeated use has a different effect. Retrieval and application bind knowledge to
 
 The mind preserves pathways more reliably than inventories. Books and tools can retain details; I need enough concepts, patterns and judgement to re-enter a subject and use them. Do not optimise for how much has passed through my mind. Optimise for what my mind has been trained to do.
 
+## What to practise when nothing grabs me
+
+My curiosity comes in bursts. When something grabs me, I rarely need help deciding what to explore. When nothing does and I feel like making an effort, I’d rather get better at something I already care about than go looking for a new interest or a task to tick off.
+
+For each skill I’m actively developing, keep one exercise in the relevant note that I can come back to. What do I try myself, and how do I find out where I went wrong?
+
+For example, to practise [[Language Learning|French listening]], listen to a short passage without subtitles and say what I understood. Check the transcript, then listen again for words I knew on paper but missed in speech.
+
 ## A stopping rule for curiosity
 
 Curiosity alone creates an intellectual random walk: every interesting question exposes another layer, but supplies no reason to stop. A chosen capability constrains what is worth pursuing:

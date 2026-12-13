@@ -8,6 +8,10 @@ Treat these as [[Bounded commitment|bounded commitments]], not unlimited duties.
 - **Health** — see [[personal/Health|Health]]. Support both physical and mental health. Restore regular exercise, address the weight gained over the last few months, reduce unnecessary stimulation, and protect unclaimed time for [[The importance of rest|real rest]].
 - **French** — resume [[Language Learning]], with native audio comprehension as the main goal. Use vocabulary study and regular listening to make measurable progress.
 
+## What do I feel like doing?
+
+If I’m curious about something, follow it. If nothing grabs me and I want to use the time to get better at something, [[Capability should direct learning#What to practise when nothing grabs me|return to a skill I’ve chosen]]. Leave [[Ideas]] parked unless I actually want to look for something new. Rest needs no justification.
+
 ## Focus sessions
 
 Choose when and what; try a stopping time with phone/apps blocked. Timeboxing is an experiment, not a proven fix. Evidence supports [specific plans](https://doi.org/10.1016/S0065-2601(06)38002-1) and [a two-week smartphone-internet block](https://doi.org/10.1093/pnasnexus/pgaf017), not this exact routine.
