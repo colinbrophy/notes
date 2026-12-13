@@ -95,6 +95,7 @@ Phased strategy:
 
 ## Ideas and links
 
+- [Beyond comprehensible input](https://doi.org/10.3389/fpsyg.2025.1636777) — a critique of Krashen’s comprehensible input hypothesis.
 - [[When to stop language study]] — use a quality check for demanding study rather than a daily ceiling.
 - French numbers
 - Build language tracker

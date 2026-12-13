@@ -9,6 +9,8 @@ Money ideas and reference material, not commitments. See [[Ideas]].
 - Your latest statement is ready
     - https://mail.google.com/mail/#all/19d57f5ea3aac2ad
 
+- Could AI fetch financial statements automatically?
+
 ## Old accounts
 
 - [[Waters ESPP]] — Fidelity access restored; remaining shares and cash still unconfirmed.

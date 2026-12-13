@@ -1,5 +1,6 @@
 
 - [ ] https://www.reddit.com/r/LucyLetbyTrials/comments/1shph08/interview_with_prof_john_ashton_former_regional/
+- [ ] Consider Reddit AutoModerator for the Letby subreddit.
 - [ ] Create a message or use the community guide to get people to read the rules before commenting.
 - [ ] Write a message that encourages people to contribute to the Wiki. Point out how ephemeral discussion is otherwise.
 - [ ] deal with prof Gill puppeer criticsm
@@ -11,6 +12,10 @@
 Peice of privilege 
 
 Go over the law commission report on criminal appeals.
+
+## Research tools
+
+- Try a retrieval-augmented generation (RAG) query engine for the Letby case documents.
 
 ## Possible topics
 

@@ -4,16 +4,20 @@ Home ideas and possibilities, not commitments. See [[Ideas]] for other idea note
 
 - New rent
     - Idea of moving out, not a commitment.
-- Sort out new room
-    - SOrt out wires
 - Bathroom sorted out
 - Sort out loft
+    - Get the Pokémon cards down and check what they’re worth. Only sell them if they’re worth the effort.
 - Phone charging system
-- New chair, and maybe a footrest of some kind?
-    - Pending room move
 - EoW plan
     - Stockpiling
     - https://www.theguardian.com/commentisfree/2026/sep/17/apocalypse-stockpiling-end-of-world-how-to-prepare
+
+## Room setup — on hold
+
+I’m staying in a temporary room and expect to move again in 1–3 months. Revisit the setup after the move.
+
+- Sort the cables and get a workable chair and desk setup. Consider a footrest if needed.
+- Keep the original budget: up to three 45-minute sessions. Stop when the setup is comfortable and usable, or when the sessions are up.
 
 ## Three-day outage buffer
 
@@ -23,10 +27,13 @@ Home ideas and possibilities, not commitments. See [[Ideas]] for other idea note
 
 ## Purchase ideas
 
+- Consider upgrading earphones.
+
+### Personal style and grooming
+
 - Shaving mess: tiny hairs are hard to clean up. Prefer reducing scattering rather than replacing cleanup with bib/towel setup and washing.
     - Possible option: a trimmer with built-in vacuum suction, if it reduces the total hassle, including emptying and cleaning it. Not a decided purchase.
-- Sort out a again i.e shop
-    - Buy wax clay etc
-        - https://chatgpt.com/c/6a89fe19-947c-83eb-8632-ead83f7fa74c
-    - More clothes
-    - Shoes for work
+- Ask ChatGPT for hairstyle and clothing ideas.
+- Compare [hair gel, wax and clay](https://chatgpt.com/c/6a89fe19-947c-83eb-8632-ead83f7fa74c) before buying.
+- More clothes, especially plain hoodies.
+- Shoes for work.

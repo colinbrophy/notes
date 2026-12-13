@@ -28,6 +28,7 @@ Platform roles at quant firms still fit the second path above. See [[Routes into
 
 ## Ambitions and ideas
 
+- Consider paying for a professional photo.
 - networking
     - Build a professional network for my career.
 - Consider joining BCS (British Computer Society).

@@ -4,6 +4,10 @@
 
 Entry point for the maths notes.
 
+## Learning experiments
+
+- Try [Noah Tye’s document camera setup](https://x.com/noahlt/status/2108675665373589841) to get feedback from ChatGPT while solving maths problems on paper.
+
 ## Foundations and philosophy
 
 - [[Foundations of mathematics]]

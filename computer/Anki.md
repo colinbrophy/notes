@@ -25,6 +25,6 @@
 
 ## Maintenance ideas
 
-- Fix anki cards that need fixing (to fx)
+- Fix poor cards and adjust card generation to avoid repeating the same mistakes.
 - audit learnt list for acualyly ignored
 - anki terinal

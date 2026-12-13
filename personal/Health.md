@@ -5,6 +5,8 @@ Health ideas and routines, not commitments. See [[Ideas]] for other idea notes.
 - Activate your MyMFT account to communicate with your health care team!
     - https://mail.google.com/mail/#all/1a03412a7c77f517
 - Consider buying an air purifier.
+- Consider a water flosser.
+- Find a book to wind down with.
 - No social D
     - Only drink alcohol on social occasions.
 - Need to fix health
@@ -25,3 +27,8 @@ Health ideas and routines, not commitments. See [[Ideas]] for other idea notes.
     - Done when you have used it for 2 months
     - Bacne
         - When used cream for 2 months se reasults.
+
+## Digital habits
+
+- Try a screen time widget.
+- Can I cut down on phone use without Brick, or would it help?

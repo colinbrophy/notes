@@ -89,7 +89,7 @@
 
 ### Tool reviews
 
-- [ ] Review [[Firefox]]
+- [ ] Review [[Firefox]], especially shortcuts for faster browser navigation.
 - [ ] Review [[Neovim]]
 - [ ] Review [Zed](https://zed.dev/)
 - [ ] Review [[Anki]]
@@ -157,6 +157,12 @@
 - [ ] [[tmux]]: terminal multiplexer
 - [x] `wl-copy`: Wayland clipboard copy
 - [ ] `chafa`: render images in the terminal
+
+### Application shortcuts
+
+- [ ] [[Obsidian]] keyboard shortcuts
+- [ ] Claude keyboard shortcuts
+- [ ] ChatGPT keyboard shortcuts
 
 ### Desktop / window management
 

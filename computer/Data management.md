@@ -4,6 +4,7 @@ Ideas and possibilities, not commitments. See [[Ideas]].
 
 - Consider using a passkey for WhatsApp chat backups.
 - Full disk image
+- Consider [[Hetzner]] for backup storage.
 - Go through accounts delete and/or download data
 - Plan for chat leak
 - Think about digital legacy
@@ -22,6 +23,15 @@ Ideas and possibilities, not commitments. See [[Ideas]].
         - Decdi
 - Your new photos & files are no longer saving to OneDrive
     - https://mail.google.com/mail/#all/19d35a31ed9d2670
+
+## Privacy opt-outs
+
+Optional checks. These don’t imply I’m currently opted in.
+
+- **AI training:** Check LinkedIn’s model training setting, object to Meta using personal data for AI training, and turn off “Help Improve our AI models” in Claude.
+- **Marketing:** Opt out of Experian’s direct marketing processing, including profiling. Check Nectar’s use of shopping history for personalised digital ads and Google’s personalised ads in My Ad Centre.
+- **Strava:** Check activity data use for AI and product improvements, and whether activities contribute to community heatmaps.
+- **DNA services, if used:** Review optional research consent at AncestryDNA and 23andMe. Also check individual-level data sharing at 23andMe. If the account is no longer needed, consider downloading results before requesting account and data deletion and sample destruction.
 
 ## Account hygiene
 

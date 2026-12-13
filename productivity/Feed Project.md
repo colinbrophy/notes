@@ -5,6 +5,7 @@
 - Quit YouYube recoomentations.
 - Social media cutback
 - Better podcasts app
+- Try a [custom AI podcast](https://x.com/thejaan/status/2102807748471865556).
 
 ## Captured items
 

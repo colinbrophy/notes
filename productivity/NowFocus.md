@@ -7,8 +7,6 @@ Treat these as [[Bounded commitment|bounded commitments]], not unlimited duties.
 - **Career plan** — [[Career development]].
 - **Health** — see [[personal/Health|Health]]. Support both physical and mental health. Restore regular exercise, address the weight gained over the last few months, reduce unnecessary stimulation, and protect unclaimed time for [[The importance of rest|real rest]].
 - **French** — resume [[Language Learning]], with native audio comprehension as the main goal. Use vocabulary study and regular listening to make measurable progress.
-- **Make the new room comfortable** — see [[personal/Home|Home]]. Sort the wires and get a workable chair/desk setup. Budget: three 45-minute sessions. Enough means comfortable and usable, not perfect; stop when that is achieved or the sessions are used, then consciously decide whether more is worthwhile.
-- **Triage ideas a little further** — one 30-minute pass through [[Ideas]]. Put clear items into the linked topic notes, keeping them reachable and preserving their meaning. Leave ambiguous items alone. Stop when the time is up; an empty list is not the goal.
 
 ## Focus sessions
 
@@ -16,12 +14,17 @@ Choose when and what; try a stopping time with phone/apps blocked. Timeboxing is
 
 ## Waiting
 
+- **Room setup** — on hold until the next move, expected in 1–3 months. See [[personal/Home#Room setup — on hold|Home]].
 - [[Project – Letby]] — the case is largely in the hands of the CCRC. There is little useful action for me to take now, so monitor developments without manufacturing work. Possible topics stay in [[personal/letby/Letby ideas|Letby ideas]].
 
 ## Parked
 
 Not active commitments or a queue to work through. No review schedule; return only by choice. Details stay in the linked notes.
 
+- Personal computing experiments — [[computer/Computer index#Optional projects and tools|Computer index]]
+- [[project-centred-wayland-workspace-manager(1)|Wayland workspace manager]]
+- Mathematics — [[personal/maths/Maths index|Maths index]]
+- Habit experiments — [[personal/Habits|Habits]]
 - Feed/media experiments — [[productivity/Feed Project|Feed Project]]
 - Data and account hygiene ideas — [[computer/Data management|Data management]]
 - Relationship ideas — [[personal/Relationships|Relationships]]
@@ -29,9 +32,9 @@ Not active commitments or a queue to work through. No review schedule; return on
 - Optional work/tooling ideas — [[work/Do At Work|Do At Work]]
 - Typing ideas — [[productivity/Typing|Typing]]
 - Task-system ideas — [[productivity/TaskSetup|TaskSetup]]
-- Other home possibilities — [[personal/Home|Home]]; only the room project above is active.
+- Other home possibilities — [[personal/Home|Home]].
 - Money ideas and optional offers — [[personal/Money|Money]]
-- General interests and reading — [[Ideas]]; the bounded triage pass is active, not the ideas themselves.
+- General interests and reading — [[personal/Interests|Interests]].
 
 ## Bounded background task
 

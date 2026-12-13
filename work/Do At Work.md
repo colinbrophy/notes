@@ -1,4 +1,5 @@
 # Do At Work
+- [ ] Try `etckeeper` at work.
 - [ ] Look into GitHub Actions dependency lockfiles: https://www.reddit.com/r/devops/comments/1xmlv6c/github_actions_now_supports_dependency_lockfiles/
 - [ ] Try any of the pstack skills: https://github.com/cursor/plugins/tree/main/pstack
 - [ ] https://github.com/The-PR-Agent/pr-agent
