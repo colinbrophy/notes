@@ -28,8 +28,6 @@ A stronger reviewer does not automatically justify lighter evidence gathering. I
 
 When the same failure recurs, examine the original output and corrections. Identify the failure mode and propose the smallest instruction or check that would prevent it. Save an adopted rule where the workflow actually reads it, with an example of the desired behaviour. Verify it on later work; a saved instruction is not evidence that the problem is solved.
 
-Distilled from a [shared chat](https://chatgpt.com/share/6ac3f243-423c-83ed-9560-82ee93fe2f2e).
-
 ## Cost per satisfactory result
 
 Judge efficiency by the cost of reaching an acceptable result: model usage, tool calls, retries, waiting, verification and my attention. A cheaper attempt saves little if recovery requires repeated supervision.
@@ -40,7 +38,7 @@ Use a simple default while it meets my needs. Optimise routing when quality, cos
 
 Treat model choice and reasoning effort as settings to compare on representative tasks. Use the same inputs, judge the completed results and keep the lightest setup that meets the quality bar. A universal escalation ladder is less useful than evidence from my workload.
 
-Distilled from a [shared chat](https://chatgpt.com/share/6ac2b31d-4b9c-83eb-acdf-1af5c9e59ad0), with the comparison approach supported by [OpenAI's model-selection guidance](https://developers.openai.com/api/docs/guides/model-selection).
+The comparison approach is supported by [OpenAI's model-selection guidance](https://developers.openai.com/api/docs/guides/model-selection).
 
 ## Example: BLISS
 

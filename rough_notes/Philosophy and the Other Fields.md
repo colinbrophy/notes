@@ -36,5 +36,3 @@ Dennett is an example of valuable synthesis, not evidence that there is a large 
 A shortlist of productive areas doesn’t show that the profession is organised around them. The [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/demographics) reports overlapping specialisms, including substantial numbers in both metaphysics and normative ethics; it can’t tell us what share of philosophers’ work passes this test.
 
 Related: [[Philosophy of mathematics]], [[Intellectual entertainment]].
-
-Sources: [earlier chat](https://chatgpt.com/share/6acd59a4-ba1c-83eb-820b-136c0a131cfe) and [follow-up on summaries and philosophy](https://chatgpt.com/share/6b1e93ff-7028-83ed-9dd8-ec6f4a8af40c).

@@ -18,4 +18,4 @@ Choose structure to solve an observed bottleneck. Agent count and specialist rol
 
 Related: [[End-to-end agent workflows]], [[AI coding agents]], [[Authority in multi-agent systems]], [[Parallel machines, serial attention]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac3f243-423c-83ed-9560-82ee93fe2f2e) and its [expanded version](https://chatgpt.com/share/6ac3f9e0-a710-83ed-a020-eba0c0b5dd34), distilled into workflow heuristics. [Anthropic's research-system account](https://www.anthropic.com/engineering/multi-agent-research-system) provides a concrete example of compact handoffs and the costs of shared context and dependencies.
+[Anthropic's research-system account](https://www.anthropic.com/engineering/multi-agent-research-system) provides a concrete example of compact handoffs and the costs of shared context and dependencies.

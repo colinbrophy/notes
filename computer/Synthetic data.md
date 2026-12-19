@@ -16,4 +16,4 @@ Concrete examples: [Llama 3's training paper](https://arxiv.org/html/2407.21783v
 
 Related: [[RL scaling, reliability, and limits (chat capture)]], [[LLMs]], [[dynamic_learning_in_ai_vs_biology]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb). The loop is a framework, not a claim that indefinite self-improvement is established.
+The loop is a framework, not a claim that indefinite self-improvement is established.

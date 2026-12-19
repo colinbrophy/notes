@@ -8,4 +8,4 @@
 - Ask Fidelity Stock Plan Services **in writing** to confirm any remaining shares or cash and provide the purchase, sale, transfer and withdrawal history, statements and tax documents. Ask for a copy of all personal data in the same message if wanted. Try [Fidelity US secure messaging](https://www.fidelity.com/customer-service/contact-us); `sps@fidelity.com` is a possible fallback, but its use for privacy requests is unconfirmed. Ask for secure electronic verification rather than emailing ID documents.
 - Save the records before closing. Close only once Fidelity confirms no assets remain or any remaining assets have been dealt with. If requesting deletion, expect some records to be retained for legal or regulatory reasons.
 
-[Source conversation](https://chatgpt.com/share/6b1e9264-bcdc-83ed-80a7-857acb58a700) · [[Money]] · [[Data management]]
+[[Money]] · [[Data management]]

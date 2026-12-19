@@ -21,4 +21,4 @@ Exposition can be useful and enjoyable. Recognising its purpose helps me judge w
 
 Related: [[Intellectual entertainment]], [[Thinking deeply]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2b08d-eeb0-83ed-bbc2-62f45a6f1e76); generalised from the discussion of style. The underlying article was not independently reviewed.
+This interpretation of the writing style is tentative. The underlying article was not independently reviewed.

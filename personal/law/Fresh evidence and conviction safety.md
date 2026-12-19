@@ -14,4 +14,4 @@ The court makes its own assessment, while respecting the jury's role and its own
 
 Related: [[Grounds of appeal]], [[Legal judgments]].
 
-Prompted by a [shared chat](https://chatgpt.com/share/6ac2b2cc-c910-83eb-984c-86a59fa90285); legal distinctions checked against the sources above.
+Legal distinctions checked against the sources above.

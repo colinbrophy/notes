@@ -11,5 +11,3 @@ Solo interests can occupy time without supplying shared experiences or something
 A question to retain: what am I actually looking forward to?
 
 Related: [[People are nicer than you think (chat capture)]], [[Bounded commitment]].
-
-Source: [shared chat](https://chatgpt.com/share/6ac2afed-eb44-83eb-bc7e-97ce033c631c).

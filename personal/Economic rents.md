@@ -28,5 +28,3 @@ A high salary might reflect compensation for risk, unpleasant conditions or a ge
 ## Related concepts
 
 [[Bargaining power]] · [[Tournament theory]] · [[Ownership and residual claims]] · [[Technology diffusion and local rents]]
-
-[Source conversation on very high pay and innovation rents](https://chatgpt.com/share/6b1e95d1-e4e4-83eb-9086-808a26e54b08)

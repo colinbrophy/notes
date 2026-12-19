@@ -28,5 +28,3 @@ Speculation can still earn its place by suggesting a new direction, exposing an 
 I can leave a question unresolved and revisit it when relevant methods change. See [[Capability should direct learning]] for the broader stopping rule and [[Do not infer depth from omission]] for the related mathematical trap.
 
 Related: [[Philosophy of mathematics]], [[Philosophy and the Other Fields]].
-
-Source: [shared chat](https://chatgpt.com/share/6acd59a4-ba1c-83eb-820b-136c0a131cfe).

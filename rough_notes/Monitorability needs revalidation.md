@@ -14,4 +14,4 @@ Detection also needs a response path. OpenAI's [misalignment monitoring document
 
 Related: [[Authority in multi-agent systems]], [[Mechanisms before aggregate AI risk]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2b15c-3948-83ed-9db4-33f5454143e2); the late qualification is part of the takeaway.
+The late qualification is part of the takeaway.

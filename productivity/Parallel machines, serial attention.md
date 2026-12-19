@@ -17,5 +17,3 @@ Spend additional compute on verification when it earns its cost. Keep review con
 Measure the workflow by accepted results and the attention needed to reach them. Let agents or finished outputs wait when keeping them busy would fragment my concentration. Reduce work in flight when the review queue becomes the bottleneck.
 
 Related: [[AI coding agents]], [[End-to-end agent workflows]], [[Subagents need a reason]].
-
-Source: [expanded shared chat](https://chatgpt.com/share/6ac3f9e0-a710-83ed-a020-eba0c0b5dd34).

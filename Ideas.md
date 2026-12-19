@@ -20,3 +20,5 @@
 - [[personal/letby/Letby ideas|Letby ideas]]
 - [[personal/languages/Language Learning|Language Learning]]
 - [[productivity/TaskSetup|Task system ideas and questions]]
+
+- Gpt auto diary setup used daily chats to

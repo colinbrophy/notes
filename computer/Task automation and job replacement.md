@@ -19,6 +19,8 @@ Likewise, employment can change through hiring rather than firing. Hypotheticall
 
 **Heuristic:** assess task capability, dependable role coverage, and realised business value separately. A strong benchmark result does not settle all three. This is a way to examine the economics, not a claim that replacement cannot happen. Current bottlenecks may themselves be automated; track end-to-end deployment results rather than treating them as permanent career protection.
 
+For [[Career development]], AI making my platform experience more valuable today doesn't mean it will stay scarce. Test its market value while I have options, and keep building judgement in architecture, operations and managing people. I don't need a forecast of when or whether the role will disappear to justify that.
+
 Related: [[dynamic_learning_in_ai_vs_biology]], [[Planning without an AI forecast]], [[AI coding agents]], [[Career capital]], [[Principal-agent problem]], [[Opportunity cost]].
 
-Sources: [shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb) and the revised November 2026 concept notes. Survey figures and current labour-market claims were not carried over.
+Based in part on the revised November 2026 concept notes. Survey figures and current labour-market claims were not carried over.

@@ -13,5 +13,3 @@ For example, asking how minds gain access to abstract objects already adopts a p
 I do not need to settle these questions before doing mathematics. Treat them as candidates for inquiry under [[Premature philosophical problems]], rather than unfinished prerequisites.
 
 Related: [[Foundations of mathematics]], [[Philosophy and the Other Fields]].
-
-Source: [shared chat](https://chatgpt.com/share/6acd59a4-ba1c-83eb-820b-136c0a131cfe).

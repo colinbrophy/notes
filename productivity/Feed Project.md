@@ -11,8 +11,6 @@
 
 - [ ] opencode/pi setup
 
-    https://chatgpt.com/share/6ac123ff-bfd0-83eb-860c-d4e4f9caae26
-
 - [ ] Free RSS option inoreader pay
 - [ ] App timerd
     - [ ] Mastodon

@@ -10,4 +10,4 @@ Study can also reinforce prominence: material that gets cited and taught becomes
 
 For [[Personal Knowledge Management]], a related inference is that easily captured material can crowd out fleeting thoughts. [[Preserve the Non-Obvious]] supplies the existing capture rule; this explains why relying on later retrieval can miss things worth keeping.
 
-Source: [shared chat](https://chatgpt.com/share/6ac2af11-d3c8-83eb-a19e-1d20dc45afa6); a working model, not independently researched here.
+A working model, not independently researched here.

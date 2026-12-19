@@ -59,7 +59,7 @@ A conventional request lets the model supply familiar defaults. Unusual business
 
 Delegating implementation does not settle what the system should do. Reading less source can be workable when behaviour is well specified and checked; it is not equivalent to understanding less of the intended system. Model-generated tests also need an independent account of the requirements, or they may validate the same mistaken assumption as the code.
 
-Distilled from a [shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb). Related: [[Tacit knowledge]].
+Related: [[Tacit knowledge]].
 
 ## Put human judgement at useful boundaries
 
@@ -83,7 +83,7 @@ An issue swarm can work through already-filed, independent issues without requir
 
 Spare capacity that would otherwise expire can justify bounded attempts, provided the results are worth my review time. Available tokens do not make attention free. Keep changes isolated and prevent overlapping edits.
 
-For the broader decision rule, see [[Subagents need a reason]]. Distilled from a [shared chat](https://chatgpt.com/share/6ac3f243-423c-83ed-9560-82ee93fe2f2e) and its [expanded version](https://chatgpt.com/share/6ac3f9e0-a710-83ed-a020-eba0c0b5dd34).
+For the broader decision rule, see [[Subagents need a reason]].
 
 Practical workflow: [[AI coding agent workflow]].
 

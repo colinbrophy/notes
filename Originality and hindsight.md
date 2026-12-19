@@ -9,5 +9,3 @@ Hirst’s talent was seeing what would make people react and making it happen. A
 The startup-founder analogy fits because he could spot an opportunity, assemble people and get the work in front of an audience. As a student he organised *Freeze* instead of waiting for a gallery to find him. He didn’t invent spectacle; he understood what it could do in the media culture of his time.
 
 “I could have done that” usually means “I could copy it now that I’ve seen it.” That misses the judgement it took to see that the idea could work. The stronger criticism is to say what the work did or didn’t do for you. Originality, publicity and price don’t settle that.
-
-[Source conversation](https://chatgpt.com/share/6b1e9332-e718-83eb-8ca6-05ed61523f81)

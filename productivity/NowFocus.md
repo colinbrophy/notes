@@ -5,6 +5,7 @@ Treat these as [[Bounded commitment|bounded commitments]], not unlimited duties.
 ## Active
 
 - **Career plan** — [[Career development]].
+- **[[Buying a first home]]** — shortlist places near work and family with a separate computer room. Start around £200k–£250k and check the full monthly cost on current pay before deciding what’s worth viewing.
 - **Health** — see [[personal/Health|Health]]. Support both physical and mental health. Restore regular exercise, address the weight gained over the last few months, reduce unnecessary stimulation, and protect unclaimed time for [[The importance of rest|real rest]].
 - **French** — resume [[Language Learning]], with native audio comprehension as the main goal. Use vocabulary study and regular listening to make measurable progress.
 

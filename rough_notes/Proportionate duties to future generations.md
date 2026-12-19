@@ -14,4 +14,4 @@ For policy calculations, distinguish discounting resources for time and opportun
 
 Related: [[Duties without maximising]], [[Survival is not importance]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2afed-eb44-83eb-bc7e-97ce033c631c); a working ethical stance.
+This is a working ethical stance.

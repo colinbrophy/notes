@@ -8,4 +8,4 @@ That’s the question behind the Krugman discussion: **does the evidence show th
 
 The converse matters too: Europe can hold valuable positions in the same supply chain without reproducing Silicon Valley. Dutch lithography is a concrete example. The case for duplicating such specialised capabilities for security is separate from the case for doing so efficiently.
 
-Related: [[Economic rents]], [[Bargaining power]]. [Source conversation](https://chatgpt.com/share/6b1e95d1-e4e4-83eb-9086-808a26e54b08).
+Related: [[Economic rents]], [[Bargaining power]].

@@ -18,4 +18,4 @@ Fair contribution is a starting point for helping. Others' refusal need not tran
 
 Related: [[Proportionate duties to future generations]], [[Bounded commitment]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2afed-eb44-83eb-bc7e-97ce033c631c); a tentative personal position, not a claim about philosophers' consensus.
+A tentative personal position, not a claim about philosophers' consensus.

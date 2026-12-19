@@ -25,9 +25,17 @@ A larger employer can pay more without the day-to-day work being proportionally 
 
 Employer selection is a lever in its own right: before assuming I need more skills to earn more, test what other employers will pay for the skills I already have.
 
+## Read vacancy charts by the work, not just the title
+
+My difficult search in 2024 tells me what I could get then. Before treating it as a verdict on the profession, check comparable periods on [IT Jobs Watch](https://www.itjobswatch.co.uk/jobs/uk/platform%20engineer.do) across DevOps, platform, SRE and cloud infrastructure. Titles shift and adverts overlap, so don’t add the counts as if each were a distinct job. Keep general infrastructure roles separate unless the work matches.
+
+Absolute vacancies can recover while their share of IT hiring stays low if the whole market grows faster. For my search, count distinct openings I’d actually take at my level, pay and location. For a claim about AI displacing the field, neither chart alone separates automation from the wider hiring cycle.
+
 ## Examples from our discussions
 
-A raise is a meaningful improvement without proving that the new salary is the market-clearing rate. Interviewing for higher-paid platform roles can test whether higher pay is realistically available and which gaps matter. [[Pay case 2026]] records advertised salaries and a specific negotiation; those figures are not actual offers.
+A raise is a meaningful improvement without proving that the new salary is the market-clearing rate. Interviewing for higher-paid platform roles can test whether higher pay is realistically available and which gaps matter. The pay thresholds in [[Career development]] describe what would make a move worthwhile to me. Neither those thresholds nor advertised salaries are actual offers.
+
+A pay rise doesn't create a debt of loyalty. I can appreciate it and still interview. Don’t count on a counteroffer; if one comes, check whether it changes anything I wanted to leave for besides pay.
 
 ## Limits and ways to test it
 

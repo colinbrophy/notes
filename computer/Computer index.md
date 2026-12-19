@@ -44,6 +44,7 @@ Curated entry point for the `computer/` folder. Start here when you want the mai
 ## Systems, storage, and infrastructure
 
 - [[Data management]]
+- [[Email authentication]] — SPF, DKIM and DMARC alignment
 - [[tty]]
 - [[NixOS]]
 - [[Cloud Storage]]

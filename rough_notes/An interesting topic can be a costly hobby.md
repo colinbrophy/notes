@@ -15,5 +15,3 @@ Hobbies need no practical payoff. Enjoyment can be enough. But I should judge th
 A useful response is [[Bounded commitment|containment]]: a smaller time budget, selective reading and a limit on community obligations. I can retain the interest without letting every interesting detail claim more attention.
 
 Related: [[True Crime]], [[Capability should direct learning]], [[Rule of law, public discourse, and restraint]].
-
-Source: [shared chat](https://chatgpt.com/share/6ac2b2cc-c910-83eb-984c-86a59fa90285).

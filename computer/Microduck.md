@@ -9,5 +9,3 @@ Microduck is a real small biped from Pollen Robotics, with [public code](https:/
 - [Open Duck Mini](https://github.com/apirrone/Open_Duck_Mini) — closest DIY equivalent if the fun is building and training it yourself.
 - [Petoi Bittle](https://www.petoi.com/) — programmable quadruped if tinkering matters more than bipedal movement.
 - [Disney BDX droids](https://la.disneyresearch.com/bdx-droids/) — research example of giving a robot personality through how it moves, not a kit to buy.
-
-[Source conversation](https://chatgpt.com/share/6b1e9389-1f94-83ed-9cea-0d9ee3070c11)

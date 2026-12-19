@@ -2,8 +2,7 @@
 
 Home ideas and possibilities, not commitments. See [[Ideas]] for other idea notes.
 
-- New rent
-    - Idea of moving out, not a commitment.
+- [[Buying a first home]] is active in [[NowFocus]]. Look for a separate computer room close to work and family. Check whether the location still works without owning a car.
 - Bathroom sorted out
 - Sort out loft
     - Get the Pokémon cards down and check what they’re worth. Only sell them if they’re worth the effort.
@@ -24,6 +23,10 @@ I’m staying in a temporary room and expect to move again in 1–3 months. Revi
 - Plan for a power cut that also takes out tap water, mobile data and card payments. A power bank keeps the phone on, but it can't bring back the network; a battery or wind-up FM radio gives you another way to get updates.
 - Check what's already at home before buying anything: three days of drinking water (9 L per person), food that needs no cooking, essential meds, a working torch and spare batteries, a charged power bank and a little cash. Keep the torch and radio somewhere easy to find in the dark, and test them.
 - Three days is a planning target, not a promise that services will be back. [UK Prepare checklist](https://prepare.campaign.gov.uk/get-prepared-for-emergencies/); prompted by the BBC's [What happens if all the lights go out?](https://www.bbc.com/news/articles/ck5ynnj05z8no) (7 November 2026).
+
+## Insurance when moving
+
+Check whether the building is insured through the lease and what I still need to cover myself. Keep an eye on legal expenses cover, especially for employment disputes. In my previous claim, having funding behind me made it credible that I could pursue the case even if paying a solicitor myself wouldn’t have made sense. Check eligibility, exclusions, waiting periods and when I need to notify the insurer.
 
 ## Purchase ideas
 

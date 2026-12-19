@@ -11,4 +11,4 @@
 
 **What the evidence supports:** [Nakata’s vocabulary study](https://doi.org/10.1017/s0272263116000280) found that extra same-session retrievals could improve retention while producing less learning per minute. A [meta-analysis of second-language practice](https://doi.org/10.1111/lang.12479) supports spacing repeated encounters. An [intensive-course comparison](https://eric.ed.gov/?id=EJ796952) found that five-hour days could work well but didn’t isolate the value of the fifth hour. None establishes a daily cutoff for a mix of study, reading, listening and conversation. The numbers above are a trial rule, not measured thresholds.
 
-[Source conversation](https://chatgpt.com/share/6b1e9660-30fc-83eb-8de9-f40a5464bc56) · [[Language Learning]]
+[[Language Learning]]

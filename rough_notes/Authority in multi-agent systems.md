@@ -12,4 +12,4 @@ Enforce consequential boundaries outside the model. Tool names and instructions 
 
 Related: [[AI coding agents]], [[End-to-end agent workflows]], [[Monitorability needs revalidation]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2b15c-3948-83ed-9db4-33f5454143e2), distilled into an implementation heuristic. The individual incident timelines were not independently reconstructed here.
+This is an implementation heuristic. The individual incident timelines were not independently reconstructed here.

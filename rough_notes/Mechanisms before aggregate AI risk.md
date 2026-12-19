@@ -20,4 +20,4 @@ An adversary stipulated to defeat every safeguard is a useful stress test, but t
 
 Related: [[Planning without an AI forecast]], [[AI risk depends on domain bottlenecks]], [[Monitorability needs revalidation]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2b15c-3948-83ed-9db4-33f5454143e2); a decision heuristic, not an extinction-risk estimate.
+A decision heuristic, not an extinction-risk estimate.

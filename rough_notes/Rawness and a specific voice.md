@@ -12,4 +12,4 @@ This adds a distinction to [[LLMs]]: producing a convincing expression and havin
 
 Related: [[Why do AI generated notes feel meaningless?]], [[Taste as a Luxury]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2af11-d3c8-83eb-a19e-1d20dc45afa6); an interpretation to revisit, not an established account of creativity.
+An interpretation to revisit, not an established account of creativity.

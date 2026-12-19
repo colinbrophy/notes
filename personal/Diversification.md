@@ -17,7 +17,7 @@ An index fund diversifies across many companies. A single business or property c
 
 ## Examples from our discussions
 
-Passive index investing can be attractive even if individual business acquisitions sometimes yield higher returns. A home can still make sense for housing reasons, but should not be confused with a globally diversified portfolio.
+Passive index investing can be attractive even if individual business acquisitions sometimes yield higher returns. [[Buying a first home]] diversifies some risks while concentrating others. An index fund spreads company risk, but my concern also includes losing access to a brokerage account. I can still live in my house during an account freeze. That’s a different benefit from reducing portfolio volatility; a leveraged stake in one local property could increase it.
 
 ## Limits and ways to test it
 

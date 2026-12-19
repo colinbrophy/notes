@@ -16,4 +16,4 @@ The same question applies to an autonomous agent: what inference, accounts, infr
 
 Related: [[Mechanisms before aggregate AI risk]], [[Networking]], [[AI coding agents]].
 
-Source: [shared chat](https://chatgpt.com/share/6ac2b15c-3948-83ed-9db4-33f5454143e2); a framework for comparing risks, not a fresh domain-risk assessment.
+A framework for comparing risks, not a fresh domain-risk assessment.

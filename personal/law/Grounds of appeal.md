@@ -16,4 +16,4 @@ Within that framework, the court exercises its own judgment on safety. Even an u
 
 Related: [[Legal judgments]], [[Fresh evidence and conviction safety]].
 
-Prompted by a [shared chat](https://chatgpt.com/share/6ac2b2cc-c910-83eb-984c-86a59fa90285); legal distinctions checked against the sources above.
+Legal distinctions checked against the sources above.

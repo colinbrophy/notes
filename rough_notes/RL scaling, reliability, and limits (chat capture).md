@@ -12,7 +12,7 @@ The earlier framing of synthetic training as mainly distillation is too narrow f
 
 The reliability-compounding argument below also needs a distinction: average token-prediction loss is not a calibrated measure of consequential step failures. Under an illustrative constant, independent per-step success model, small reliability gains can strongly improve long-task success; real agents have correlated errors, checks, and recovery. A flatter loss curve alone does not determine practical usefulness.
 
-Qualification prompted by a [later shared chat](https://chatgpt.com/share/6ac2b1c7-8ac8-83ed-8719-16194e9daabb). The original capture is retained below.
+The original capture is retained below.
 
 ## Summary
 

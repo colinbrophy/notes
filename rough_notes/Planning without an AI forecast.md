@@ -12,4 +12,4 @@ Outside work, [[Capability should direct learning|personally valued capabilities
 
 Related: [[Evergreen skills for AI-assisted coding]], [[Bounded commitment]], [[Planning under uncertainty]] (estimates, deadlines and delivery trade-offs).
 
-Source: [shared chat](https://chatgpt.com/share/6ac2afed-eb44-83eb-bc7e-97ce033c631c). Forecast dates and financial projections have not been carried over.
+This plan doesn't rely on specific forecast dates or financial projections.

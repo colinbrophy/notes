@@ -21,6 +21,14 @@ The most useful capital is valuable to multiple employers and compounds with pra
 
 Production AWS, Kubernetes, Terraform, security and software engineering knowledge can travel between employers. A title or a promise of promotion has less value if it does not create demonstrable skills or credible evidence of results. Moving from Head of Platform at a small company to an individual contributor role on a stronger engineering team can be a career step up if it means harder problems, more to learn from colleagues and better future options.
 
+## What a degree can buy early on
+
+From the hiring side, five years of unrelated work may not get someone a screening call that a fresh graduate gets. A maths degree can develop and signal the ability to learn difficult material independently. It can also get me into a first job where the *next* five years build relevant experience. Knowing which projects would get a non-graduate interviewed is itself an advantage that comes from knowing people in the field.
+
+The relevant comparison is what I could realistically have done without the degree. Looking only at self-taught engineers who made it misses everyone screened out ([[Survivorship bias]]). The raw graduate pay gap has the opposite problem: some graduates would have earned more anyway. Even [estimates adjusting for prior attainment and background](https://ifs.org.uk/publications/new-estimates-impact-undergraduate-degrees-lifetime-earnings) can miss differences in ambition, support and contacts.
+
+If teams can train only so many beginners, a degree can improve my odds without creating another training place. That’s how a degree could be worth it for me without making university expansion equally valuable for everyone. See [[Student loans and informed choice]].
+
 ## Judge the next year, not the last one
 
 **Diminishing marginal returns:** a good job can stop opening new doors without getting worse day to day. Building a platform, hiring engineers, and leading delivery can give me skills and achievements I can take elsewhere. Another year of routine maintenance and the same internal battles may add less. Maintenance can still build career capital if it brings new problems, scale, or responsibility.
